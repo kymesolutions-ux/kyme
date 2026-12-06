@@ -519,6 +519,16 @@ button{font:inherit;cursor:pointer;border:0;background:none;color:inherit}
 .grupo-lista span{color:#bdb3a2;font-size:16.1px}
 @media (max-width:980px){.eq-dir{grid-template-columns:1fr}.eq-dir-foto{max-width:440px;width:100%;justify-self:center}.eq-duo{grid-template-columns:1fr}}
 @media (max-width:560px){.eq-card{grid-template-columns:1fr}.eq-card-foto{min-height:340px}.eq-card-txt{padding:4px 6px 8px}.eq-pie{flex-direction:column;align-items:flex-start}}
+
+/* ajustes 06/12: marco integrado al fondo y fotos completas del equipo */
+.eq-dir-foto{box-shadow:none;-webkit-mask-image:linear-gradient(180deg,#000 62%,rgba(0,0,0,.55) 82%,transparent 100%);mask-image:linear-gradient(180deg,#000 62%,rgba(0,0,0,.55) 82%,transparent 100%)}
+.eq-dir-foto::after{border-bottom:0}
+.eq-dir-foto img{height:92%;bottom:-2%}
+.eq-card{grid-template-columns:minmax(180px,.95fr) 1.1fr}
+.eq-card-foto{min-height:360px}
+.eq-card-foto img{top:auto;bottom:-4%;height:104%;transform:translateX(-50%);transform-origin:50% 100%}
+.eq-card:hover .eq-card-foto img{transform:translateX(-50%) scale(1.03)}
+@media (max-width:560px){.eq-card-foto{min-height:420px}}
 </style>
 <script>document.documentElement.classList.add('js');try{if(sessionStorage.getItem('jr-pre'))document.documentElement.classList.add('sin-pre')}catch(e){}</script>
 </head>
