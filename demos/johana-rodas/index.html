@@ -545,6 +545,11 @@ button{font:inherit;cursor:pointer;border:0;background:none;color:inherit}
 .folio-card.ancha{padding-top:30px;padding-bottom:24px}.folio-card.ancha .grupos{margin:14px 0 12px}.folio-card.ancha .grupos ul{gap:5px}.folio-card.ancha .link{padding-top:12px}.folio-card.ancha .link i{width:34px;height:34px}
 @media (max-width:980px){.folio-card.ancha{height:auto;min-height:min(520px,58vh)}.h-track{align-items:flex-start}.hero-serv.cinco{grid-template-columns:repeat(2,1fr)}.hero-serv.cinco li:last-child{grid-column:1/-1}}
 @media (max-width:720px){.folio-card .grupos{grid-template-columns:1fr;gap:16px}.folio-card.ancha h3{margin-top:40px}.folio-card .grupos ul{font-size:15px;gap:5px}}
+
+/* ajustes 06/12 (3): intro del equipo, Kerly destacada y fotos anchas en móvil */
+.eq-intro p+p{margin-top:12px}
+.eq-nota{margin-top:10px;padding-left:14px;border-left:2px solid var(--gold);color:var(--ivory);font-style:italic}
+@media (max-width:560px){.eq-card{grid-template-columns:1fr}.eq-card-foto{min-height:460px}.eq-card-foto img{height:100%;bottom:0}}
 </style>
 <script>document.documentElement.classList.add('js');try{if(sessionStorage.getItem('jr-pre'))document.documentElement.classList.add('sin-pre')}catch(e){}</script>
 </head>
@@ -575,7 +580,7 @@ button{font:inherit;cursor:pointer;border:0;background:none;color:inherit}
 <main>
 <!-- ================= HERO ================= -->
 <section class="hero osc" id="inicio" aria-labelledby="hT">
-  <div class="hero-bg" aria-hidden="true"><picture><source srcset="img/oficina.webp" type="image/webp"><img src="img/oficina.jpg" alt="" width="1400" height="1050"></picture></div>
+  <div class="hero-bg" aria-hidden="true"><picture><source srcset="img/oficina.webp?v=0612" type="image/webp"><img src="img/oficina.jpg?v=0612" alt="" width="1400" height="1050"></picture></div>
   <i class="mono hero-marca" aria-hidden="true"></i>
   <span class="riel" aria-hidden="true">EXP. N.° 001 · LA MOLINA · LIMA</span>
   <span class="riel der" aria-hidden="true">COMPROMISO · ÉTICA · RESULTADOS</span>
@@ -600,7 +605,7 @@ button{font:inherit;cursor:pointer;border:0;background:none;color:inherit}
       </ul>
     </div>
     <figure class="retrato">
-      <div class="arco arco-real"><img src="img/johana.webp" alt="Dra. Johana Rodas, abogada fundadora del estudio" width="632" height="1150" fetchpriority="high"></div>
+      <div class="arco arco-real"><img src="img/johana.webp?v=0612" alt="Dra. Johana Rodas, abogada fundadora del estudio" width="632" height="1150" fetchpriority="high"></div>
       <a class="flota f1" href="https://www.google.com/maps?cid=2740321370243333905" target="_blank" rel="noopener"><b>5,0</b><span><i>★★★★★</i>Reseñas en Google</span></a>
       <div class="flota f2"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 5l15 6v11c0 10-6.5 17-15 21-8.5-4-15-11-15-21V11z"/><path d="M17 24l5 5 9-10"/></svg><span><b>Consulta confidencial</b>Lun a vie · previa cita</span></div>
       <div class="sello" aria-hidden="true">
@@ -657,13 +662,13 @@ button{font:inherit;cursor:pointer;border:0;background:none;color:inherit}
   <div class="wrap">
     <div class="cab">
       <div><span class="folio">FOLIO 04 — NUESTRO EQUIPO</span><h2 class="h2 split" id="eqT"><span class="ln"><span>Detrás de cada caso,</span></span><span class="ln"><span><em>un equipo que te conoce.</em></span></span></h2></div>
-      <p class="rv">En Rodas &amp; Abogadas no eres un número de expediente. La Dra. Johana Rodas dirige tu caso y todo el equipo lo acompaña, desde la primera consulta hasta el resultado.</p>
+      <div class="rv eq-intro"><p>En Johana Rodas – Estudio Legal creemos que cada situación merece atención, responsabilidad y una respuesta jurídica estratégica.</p><p>Trabajamos de manera coordinada para brindarte asesoría personalizada, proteger tus derechos y encontrar soluciones legales adecuadas a tus necesidades.</p></div>
     </div>
 
     <article class="eq-dir rv">
       <div class="eq-dir-foto">
         <span class="eq-halo" aria-hidden="true"></span>
-        <img src="img/eq-johana-dir.webp" alt="Dra. Johana Rodas, abogada fundadora" width="819" height="1000" loading="lazy">
+        <img src="img/eq-johana-dir.webp?v=0612" alt="Dra. Johana Rodas, abogada fundadora" width="819" height="1000" loading="lazy">
         <span class="eq-sello" aria-hidden="true"><i class="mono"></i></span>
       </div>
       <div class="eq-dir-txt">
@@ -685,7 +690,7 @@ button{font:inherit;cursor:pointer;border:0;background:none;color:inherit}
 
     <div class="eq-duo">
       <article class="eq-card rv d1">
-        <div class="eq-card-foto"><img src="img/eq-angie.webp" alt="Angie Brisseth Yachas Arrieta, abogada especialista en derecho de familia" width="356" height="820" loading="lazy"></div>
+        <div class="eq-card-foto"><img src="img/eq-angie.webp?v=0612" alt="Angie Brisseth Yachas Arrieta, abogada especialista en derecho de familia" width="356" height="820" loading="lazy"></div>
         <div class="eq-card-txt">
           <span class="folio">ABOGADA · ESPECIALISTA EN FAMILIA</span>
           <h3>Angie Brisseth Yachas Arrieta</h3>
@@ -694,12 +699,13 @@ button{font:inherit;cursor:pointer;border:0;background:none;color:inherit}
         </div>
       </article>
       <article class="eq-card rv d2">
-        <div class="eq-card-foto"><img src="img/eq-kerly.webp" alt="Kerly Araceli Adama Machaca, apoyo legal del estudio" width="488" height="820" loading="lazy"></div>
+        <div class="eq-card-foto"><img src="img/eq-kerly.webp?v=0612" alt="Kerly Araceli Adama Machaca, apoyo legal del estudio" width="488" height="820" loading="lazy"></div>
         <div class="eq-card-txt">
           <span class="folio">APOYO LEGAL · TODAS LAS ÁREAS</span>
           <h3>Kerly Araceli Adama Machaca</h3>
-          <p>Da soporte en todas las áreas del estudio: revisa documentos, organiza los expedientes y hace seguimiento a los trámites para que ningún plazo se quede en espera.</p>
-          <ul class="eq-tags sm"><li>Todas las áreas</li><li>Seguimiento</li><li>Documentos</li></ul>
+          <p>Participa activamente en cada caso del estudio, en todas las áreas: colabora en la preparación de escritos y documentos, organiza los expedientes y hace seguimiento a cada trámite para que ningún plazo se quede en espera.</p>
+          <p class="eq-nota">Es el enlace que te mantiene al tanto del avance de tu caso.</p>
+          <ul class="eq-tags sm"><li>Todas las áreas</li><li>Escritos y documentos</li><li>Seguimiento de trámites</li><li>Expedientes</li></ul>
         </div>
       </article>
     </div>
@@ -714,7 +720,7 @@ button{font:inherit;cursor:pointer;border:0;background:none;color:inherit}
           <li><b>Seguimiento en cada etapa</b><span>Sabes qué se presentó, qué falta y qué esperar.</span></li>
         </ul>
       </div>
-      <img src="img/equipo.webp" alt="Equipo del Estudio Legal Johana Rodas: Kerly Araceli Adama, Johana Rodas y Angie Yachas" width="881" height="1100" loading="lazy">
+      <img src="img/equipo.webp?v=0612" alt="Equipo del Estudio Legal Johana Rodas: Kerly Araceli Adama, Johana Rodas y Angie Yachas" width="881" height="1100" loading="lazy">
     </figure>
   </div>
 </section>
@@ -743,7 +749,7 @@ button{font:inherit;cursor:pointer;border:0;background:none;color:inherit}
       <div><span class="folio">FOLIO 06 — EL ESTUDIO</span><h2 class="h2 split" id="pT"><span class="ln"><span>Por qué confiar</span></span><span class="ln"><span><em>en nosotras.</em></span></span></h2></div>
     </div>
     <div class="bento">
-      <figure class="b b-foto b-foto-real rv" data-cur="ver"><img src="img/johana-sentada.webp" alt="Dra. Johana Rodas en el estudio" width="547" height="1000" loading="lazy"><figcaption class="cap"><span>Dra. Johana Rodas</span><span>Abogada fundadora</span></figcaption></figure>
+      <figure class="b b-foto b-foto-real rv" data-cur="ver"><img src="img/johana-sentada.webp?v=0612" alt="Dra. Johana Rodas en el estudio" width="547" height="1000" loading="lazy"><figcaption class="cap"><span>Dra. Johana Rodas</span><span>Abogada fundadora</span></figcaption></figure>
       <div class="b b-cita rv d1"><span class="folio">NUESTRO LEMA</span><blockquote>«Tu confianza, <em>nuestro mayor compromiso.</em>»</blockquote></div>
       <a class="b b-nota rv d1" href="https://www.google.com/maps?cid=2740321370243333905" target="_blank" rel="noopener" aria-label="Ver reseñas en Google Maps"><span class="num">5,0</span><span><span class="est">★★★★★</span><q>Confianza desde el primer momento, gracias.</q></span></a>
       <div class="b rv d2"><svg class="ic" viewBox="0 0 48 48" aria-hidden="true"><path d="M24 5l15 6v11c0 10-6.5 17-15 21-8.5-4-15-11-15-21V11z"/><rect x="17" y="22" width="14" height="10" rx="2"/><path d="M20 22v-3a4 4 0 0 1 8 0v3"/></svg><div><h3>Confidencialidad</h3><p>Todo lo que nos cuentas está protegido por el secreto profesional.</p></div></div>
