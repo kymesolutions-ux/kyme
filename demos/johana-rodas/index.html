@@ -3,15 +3,15 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Abogados en La Molina | Estudio Legal Johana Rodas · Civil, Familia, Penal y Notarial</title>
-<meta name="description" content="Estudio Legal Johana Rodas, abogados en La Molina (Av. La Molina 905, of. 409). Derecho de familia, civil y patrimonial, penal, notarial y registral, sucesiones y contratos. ★ 5,0 en Google. WhatsApp 934 064 138.">
+<title>Abogados en La Molina | Estudio Legal Johana Rodas · Civil, Familia, Comercial, Notarial y Penal</title>
+<meta name="description" content="Estudio Legal Johana Rodas, abogados en La Molina (Av. La Molina 905, of. 409). Derecho civil y patrimonial, familia, comercial, notarial, registral y penal. ★ 5,0 en Google. WhatsApp 934 064 138.">
 <meta name="robots" content="noindex,nofollow">
 <meta name="theme-color" content="#121010">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="es_PE">
 <meta property="og:site_name" content="Estudio Legal Johana Rodas">
 <meta property="og:title" content="Estudio Legal Johana Rodas · Abogados en La Molina">
-<meta property="og:description" content="Tu confianza, nuestro mayor compromiso. Familia, civil, penal, notarial y sucesiones. Agenda tu consulta por WhatsApp.">
+<meta property="og:description" content="Tu confianza, nuestro mayor compromiso. Civil, familia, comercial, notarial, registral y penal. Agenda tu consulta por WhatsApp.">
 <meta property="og:image" content="img/og.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="favicon.ico" sizes="48x48">
@@ -29,7 +29,7 @@
  "name":"Estudio Legal Johana Rodas",
  "alternateName":"Rodas & Abogadas",
  "slogan":"Tu confianza, nuestro mayor compromiso",
- "description":"Estudio de abogados en La Molina, Lima: derecho de familia, civil y patrimonial, penal, notarial y registral, sucesiones, contratos y derecho comercial.",
+ "description":"Estudio de abogados en La Molina, Lima: derecho civil y patrimonial, familia, comercial y empresarial, notarial y registral, y penal.",
  "image":"img/oficina.jpg",
  "logo":"img/icon-512.png",
  "founder":{"@type":"Person","name":"Johana Rodas","jobTitle":"Abogada fundadora"},
@@ -529,6 +529,21 @@ button{font:inherit;cursor:pointer;border:0;background:none;color:inherit}
 .eq-card-foto img{top:auto;bottom:-4%;height:104%;transform:translateX(-50%);transform-origin:50% 100%}
 .eq-card:hover .eq-card-foto img{transform:translateX(-50%) scale(1.03)}
 @media (max-width:560px){.eq-card-foto{min-height:420px}}
+
+/* ajustes 06/12 (2): texto de portada, 5 áreas y civil con subgrupos */
+.hero h1.h1-largo{font-size:clamp(42px,5.1vw,80px);line-height:1;margin:22px 0 22px}
+.hero-tag{font-family:var(--serif);font-style:italic;font-weight:500;font-size:clamp(22px,2vw,30px);line-height:1.2;color:var(--gold-hi);margin:0 0 20px}
+.hero-serv.cinco{grid-template-columns:repeat(5,1fr);max-width:720px}
+.hero-serv.cinco b{font-size:15.2px}
+.folio-card.ancha{width:min(960px,90vw)}
+@media (min-width:1100px){.folio-card.ancha{width:min(1180px,88vw)}.folio-card.ancha .grupos{grid-template-columns:repeat(4,1fr);gap:16px 28px}}
+.folio-card .grupos{display:grid;grid-template-columns:1fr 1fr;gap:20px 30px;margin:22px 0 26px}
+.folio-card .grp h4{font-size:14.5px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--gold-hi);line-height:1.3;padding-bottom:8px;margin-bottom:10px;border-bottom:1px solid rgba(196,154,85,.22)}
+.folio-card .grupos ul{margin:0;gap:7px;font-size:15.8px}
+.folio-card.ancha h3{margin-top:34px}
+.folio-card.ancha .grupos{gap:16px 40px;margin:18px 0 22px}
+@media (max-width:980px){.folio-card.ancha{height:auto;min-height:min(520px,58vh)}.h-track{align-items:flex-start}.hero-serv.cinco{grid-template-columns:repeat(2,1fr)}.hero-serv.cinco li:last-child{grid-column:1/-1}}
+@media (max-width:720px){.folio-card .grupos{grid-template-columns:1fr;gap:16px}.folio-card.ancha h3{margin-top:40px}.folio-card .grupos ul{font-size:15px;gap:5px}}
 </style>
 <script>document.documentElement.classList.add('js');try{if(sessionStorage.getItem('jr-pre'))document.documentElement.classList.add('sin-pre')}catch(e){}</script>
 </head>
@@ -566,8 +581,9 @@ button{font:inherit;cursor:pointer;border:0;background:none;color:inherit}
   <div class="wrap hero-grid">
     <div>
       <span class="eyebrow">ESTUDIO LEGAL EN LA MOLINA</span>
-      <h1 id="hT"><span class="ln"><span>Protegemos</span></span><span class="ln"><span>tus derechos</span></span><span class="ln"><span><em>y los de tu familia.</em></span></span></h1>
-      <p class="lead">Asesoría legal clara, estratégica y confiable en familia, civil, penal, notarial y sucesiones. Te escuchamos, te explicamos en simple y defendemos tus intereses con compromiso.</p>
+      <h1 id="hT" class="h1-largo"><span class="ln"><span>Soluciones legales</span></span><span class="ln"><span>con estrategia,</span></span><span class="ln"><span><em>compromiso y confianza.</em></span></span></h1>
+      <p class="hero-tag">Defendemos tus derechos.<br>Protegemos tus intereses.</p>
+      <p class="lead">Brindamos asesoría y representación legal en materia civil, familia, comercial, notarial, registral y penal. Te acompañamos con una atención cercana, transparente y estratégica en cada etapa de tu caso.</p>
       <div class="ctas">
         <a class="btn btn-oro mag" href="https://wa.me/51934064138?text=Hola%2C%20quisiera%20agendar%20una%20consulta%20con%20el%20Estudio%20Legal%20Johana%20Rodas." target="_blank" rel="noopener">
           <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.4.1-.2 0-.3 0-.5l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3a2.9 2.9 0 0 0-.9 2.2 5.1 5.1 0 0 0 1.1 2.7 11.6 11.6 0 0 0 4.4 3.9c1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg>
@@ -575,11 +591,12 @@ button{font:inherit;cursor:pointer;border:0;background:none;color:inherit}
         </a>
         <a class="btn btn-linea mag" href="#areas">Ver áreas de práctica</a>
       </div>
-      <ul class="hero-serv" aria-label="Servicios principales">
+      <ul class="hero-serv cinco" aria-label="Áreas de práctica">
+        <li><a href="#areas"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M7 23L24 9l17 14M12 19v20h24V19M20 39V28h8v11"/></svg><b>Civil y patrimonial</b><span>Propiedad, deudas</span></a></li>
         <li><a href="#areas"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="16" cy="13" r="5"/><circle cx="32" cy="13" r="5"/><path d="M8 34c0-7 4-12 8-12s8 5 8 12M24 34c0-7 4-12 8-12s8 5 8 12"/></svg><b>Familia</b><span>Alimentos, tenencia</span></a></li>
-        <li><a href="#areas"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M7 23L24 9l17 14M12 19v20h24V19M20 39V28h8v11"/></svg><b>Civil y propiedad</b><span>Prescripción, desalojo</span></a></li>
-        <li><a href="#areas"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="14" y="9" width="18" height="10" rx="2" transform="rotate(45 23 14)"/><path d="M15.5 12.5l11 11M27 20l13 13M8 42h20"/></svg><b>Penal</b><span>Defensa desde la citación</span></a></li>
-        <li><a href="#areas"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M13 6h16l8 8v28H13z"/><path d="M29 6v8h8M18 22h14M18 28h14M18 34h8"/></svg><b>Notarial</b><span>Minutas, herencias</span></a></li>
+        <li><a href="#areas"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="7" y="15" width="34" height="24" rx="3"/><path d="M18 15v-4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v4M7 25h34M22 25v4h4v-4"/></svg><b>Comercial</b><span>Empresas, contratos</span></a></li>
+        <li><a href="#areas"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M13 6h16l8 8v28H13z"/><path d="M29 6v8h8M18 22h14M18 28h14M18 34h8"/></svg><b>Notarial y registral</b><span>Minutas, SUNARP</span></a></li>
+        <li><a href="#areas"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="14" y="9" width="18" height="10" rx="2" transform="rotate(45 23 14)"/><path d="M15.5 12.5l11 11M27 20l13 13M8 42h20"/></svg><b>Penal</b><span>Defensa y agraviados</span></a></li>
       </ul>
     </div>
     <figure class="retrato">
@@ -595,7 +612,7 @@ button{font:inherit;cursor:pointer;border:0;background:none;color:inherit}
   <a class="abajo" href="#manifiesto" aria-label="Bajar a la siguiente sección"><i></i>DESLIZA</a>
 </section>
 
-<div class="cinta" aria-hidden="true"><div><span>FAMILIA</span><span>CIVIL Y PATRIMONIAL</span><span>PENAL</span><span>NOTARIAL Y REGISTRAL</span><span>SUCESIONES</span><span>CONTRATOS</span><span>COMERCIAL</span></div><div><span>FAMILIA</span><span>CIVIL Y PATRIMONIAL</span><span>PENAL</span><span>NOTARIAL Y REGISTRAL</span><span>SUCESIONES</span><span>CONTRATOS</span><span>COMERCIAL</span></div></div>
+<div class="cinta" aria-hidden="true"><div><span>CIVIL Y PATRIMONIAL</span><span>FAMILIA</span><span>COMERCIAL Y EMPRESARIAL</span><span>NOTARIAL Y REGISTRAL</span><span>PENAL</span></div><div><span>CIVIL Y PATRIMONIAL</span><span>FAMILIA</span><span>COMERCIAL Y EMPRESARIAL</span><span>NOTARIAL Y REGISTRAL</span><span>PENAL</span></div></div>
 
 <!-- ================= MANIFIESTO ================= -->
 <section class="manif" id="manifiesto" aria-label="Nuestra forma de ejercer">
@@ -613,8 +630,8 @@ button{font:inherit;cursor:pointer;border:0;background:none;color:inherit}
   <div class="h-pin" id="hPin">
     <div class="h-cab wrap">
       <div class="cab">
-        <div><span class="folio">FOLIO 02 — ÁREAS DE PRÁCTICA</span><h2 class="h2 split" id="aT"><span class="ln"><span>Siete materias,</span></span><span class="ln"><span><em>un mismo compromiso.</em></span></span></h2></div>
-        <span class="h-hint" aria-hidden="true">DESLIZA →</span><div class="h-bar" aria-hidden="true"><span id="hN">01</span><span class="t"><i id="hBar"></i></span><span>07</span></div>
+        <div><span class="folio">FOLIO 02 — ÁREAS DE PRÁCTICA</span><h2 class="h2 split" id="aT"><span class="ln"><span>Cinco áreas,</span></span><span class="ln"><span><em>un mismo compromiso.</em></span></span></h2></div>
+        <span class="h-hint" aria-hidden="true">DESLIZA →</span><div class="h-bar" aria-hidden="true"><span id="hN">01</span><span class="t"><i id="hBar"></i></span><span>05</span></div>
       </div>
     </div>
     <div class="h-track" id="hTrack"></div>
@@ -653,12 +670,12 @@ button{font:inherit;cursor:pointer;border:0;background:none;color:inherit}
         <span class="folio">ABOGADA FUNDADORA · DIRECCIÓN DEL ESTUDIO</span>
         <h3>Dra. Johana <em>Rodas</em></h3>
         <p class="eq-lead">Fundó el estudio con una convicción: quien llega con un problema legal necesita entender su caso y saber siempre cuál es el siguiente paso.</p>
-        <p>Dirige personalmente la estrategia de cada expediente, revisa cada escrito antes de presentarlo y está presente en las decisiones importantes. Atiende asuntos de familia, civiles y patrimoniales, penales, notariales y registrales, y sucesiones.</p>
+        <p>Dirige personalmente la estrategia de cada expediente, revisa cada escrito antes de presentarlo y está presente en las decisiones importantes. Atiende asuntos civiles y patrimoniales, de familia, comerciales, notariales, registrales y penales.</p>
         <ul class="eq-form" aria-label="Formación académica">
           <li><b>Maestría en Derecho Procesal</b><span>Concluida · Universidad de San Martín de Porres</span></li>
           <li><b>Maestría en Violencia de Género</b><span>Maestranda · Universidad de Salamanca</span></li>
         </ul>
-        <ul class="eq-tags" aria-label="Áreas que dirige"><li>Familia</li><li>Civil y patrimonial</li><li>Penal</li><li>Notarial y registral</li><li>Sucesiones</li></ul>
+        <ul class="eq-tags" aria-label="Áreas que dirige"><li>Civil y patrimonial</li><li>Familia</li><li>Comercial y empresarial</li><li>Notarial y registral</li><li>Penal</li></ul>
         <div class="eq-pie">
           <a class="btn btn-oro mag" href="https://wa.me/51934064138?text=Hola%2C%20quisiera%20agendar%20una%20consulta%20con%20la%20Dra.%20Johana%20Rodas." target="_blank" rel="noopener">Agenda con la Dra. Rodas</a>
           <span class="eq-lema">«Tu confianza, <em>nuestro mayor compromiso.</em>»</span>
@@ -813,38 +830,37 @@ button{font:inherit;cursor:pointer;border:0;background:none;color:inherit}
 
   /* ---------- datos (fuente: afiches, Instagram y ficha del estudio) ---------- */
   var AREAS=[
-    {n:'I',t:'Derecho de familia',d:'Procesos que tocan lo más importante: tus hijos, tu pareja y tu hogar.',
-     l:['Pensión de alimentos','Tenencia y régimen de visitas','Unión de hecho','Violencia familiar (Ley 30364)','Divorcio y separación']},
-    {n:'II',t:'Civil y patrimonial',d:'Defendemos tu patrimonio con seguridad jurídica, judicial o extrajudicialmente.',
-     l:['Prescripción adquisitiva','Posesión, propiedad y desalojo','Indemnización por daños y perjuicios','Nulidad de acto jurídico','Saneamiento registral']},
-    {n:'III',t:'Derecho penal',d:'Defensa técnica desde la primera citación, con atención personalizada y confidencial.',
-     l:['Delitos contra el patrimonio','Delitos contra la vida, el cuerpo y la salud','Delitos contra la libertad','Violencia familiar en el ámbito penal','Investigación fiscal y audiencias']},
-    {n:'IV',t:'Notarial y registral',d:'Formalizamos lo tuyo sin vueltas ni errores, de la minuta a SUNARP.',
-     l:['Compraventa, donación y poderes','Mutuo con garantía hipotecaria','Cartas notariales','Independización y subdivisión','Inscripciones en SUNARP']},
-    {n:'V',t:'Sucesiones y herencias',d:'Ordenamos la herencia de tu familia y la inscribimos correctamente.',
-     l:['Sucesión intestada','Declaratoria de herederos','Partición de herencia','Inscripción en Registros Públicos']},
-    {n:'VI',t:'Obligaciones y contratos',d:'Te ayudamos a cumplir y a hacer cumplir tus derechos en cada acuerdo.',
-     l:['Compraventa y arrendamiento','Revisión y asesoría contractual','Obligación de dar suma de dinero','Ejecución de garantías']},
-    {n:'VII',t:'Comercial y societario',d:'Una base legal sólida para que tu empresa crezca tranquila.',
-     l:['Constitución de empresas','Asesoría societaria','Estatutos y poderes','Contratos comerciales']}
+    {n:'I',t:'Civil y patrimonial',d:'Propiedad, contratos, deudas y garantías.',
+     g:[{h:'Propiedad y derechos reales',l:['Prescripción adquisitiva de dominio','Posesión, propiedad y desalojo','Saneamiento físico-legal de inmuebles']},
+        {h:'Obligaciones y recuperación de créditos',l:['Obligación de dar suma de dinero','Ejecución de garantías','Cobro de deudas y cumplimiento de obligaciones']},
+        {h:'Actos jurídicos y responsabilidad civil',l:['Nulidad y anulabilidad de actos jurídicos','Indemnización por daños y perjuicios','Resolución y cumplimiento de contratos']},
+        {h:'Consultas y procedimientos especiales',l:['Rectificación de partidas','Cambio de nombre']}]},
+    {n:'II',t:'Familia',d:'Alimentos, tenencia, divorcio y unión de hecho.',
+     l:['Pensión de alimentos','Tenencia y régimen de visitas','Divorcio y separación','Unión de hecho','Violencia familiar (Ley 30364)']},
+    {n:'III',t:'Comercial y empresarial',d:'Constitución de empresas, contratos y asesoría empresarial.',
+     l:['Constitución de empresas','Contratos comerciales','Asesoría empresarial','Estatutos y poderes']},
+    {n:'IV',t:'Notarial y registral',d:'Minutas, sucesiones e inscripciones SUNARP.',
+     l:['Minutas de compraventa, donación y poderes','Sucesión intestada y declaratoria de herederos','Cartas notariales','Independización y subdivisión','Inscripciones en SUNARP']},
+    {n:'V',t:'Penal',d:'Defensa penal y representación de agraviados.',
+     l:['Defensa en investigación fiscal y audiencias','Representación de agraviados','Delitos contra el patrimonio','Delitos contra la vida, el cuerpo y la salud','Violencia familiar en el ámbito penal']}
   ];
   var CASOS=[
-    {q:'Me citaron de la comisaría o la fiscalía',tipo:'DERECHO PENAL',h:'Tienes derecho a un abogado desde el inicio.',
+    {q:'Me citaron de la comisaría o la fiscalía',tipo:'PENAL',h:'Tienes derecho a un abogado desde el inicio.',
      p:'Una citación no significa que seas culpable, pero lo que declares desde el primer día cuenta. Lo ideal es acudir con asesoría.',
      s:['Envíanos una foto de la citación (fecha, hora y dependencia).','Revisamos contigo los hechos antes de declarar.','Te acompañamos a la diligencia y seguimos la investigación.']},
-    {q:'Necesito una pensión de alimentos',tipo:'DERECHO DE FAMILIA',h:'Tus hijos tienen derecho a una pensión justa.',
+    {q:'Necesito una pensión de alimentos',tipo:'FAMILIA',h:'Tus hijos tienen derecho a una pensión justa.',
      p:'Se puede pedir, aumentar o regularizar una pensión de alimentos. Evaluamos tu situación para plantear un monto sustentado.',
      s:['Reunimos partidas de nacimiento y gastos del menor.','Preparamos y presentamos la demanda.','Te acompañamos en la audiencia hasta la sentencia.']},
-    {q:'Falleció un familiar y no dejó testamento',tipo:'SUCESIONES',h:'La sucesión intestada ordena la herencia.',
+    {q:'Falleció un familiar y no dejó testamento',tipo:'NOTARIAL Y REGISTRAL',h:'La sucesión intestada ordena la herencia.',
      p:'Sin testamento, los herederos deben declararse legalmente para poder vender, dividir o inscribir los bienes. Muchas veces se puede hacer por vía notarial.',
      s:['Revisamos partidas y bienes del causante.','Tramitamos la sucesión intestada.','Inscribimos a los herederos en Registros Públicos.']},
     {q:'Mi casa o terreno no está a mi nombre',tipo:'CIVIL Y REGISTRAL',h:'Se puede sanear la propiedad.',
      p:'Si vives o posees el inmueble hace años, o lo compraste sin escritura, existen caminos como la prescripción adquisitiva o el saneamiento registral.',
      s:['Analizamos tus documentos y la partida registral.','Definimos la vía: notarial, registral o judicial.','Llevamos el trámite hasta la inscripción.']},
-    {q:'Me deben dinero y no me pagan',tipo:'OBLIGACIONES',h:'Primero, deja constancia formal.',
+    {q:'Me deben dinero y no me pagan',tipo:'CIVIL Y PATRIMONIAL',h:'Primero, deja constancia formal.',
      p:'Una carta notarial suele ser el primer paso para exigir el pago. Si no hay respuesta, se puede iniciar un proceso de obligación de dar suma de dinero o ejecutar una garantía.',
      s:['Revisamos el contrato, vouchers o mensajes que lo prueben.','Redactamos y enviamos la carta notarial.','Si no pagan, iniciamos la acción judicial.']},
-    {q:'Quiero formalizar mi negocio',tipo:'COMERCIAL',h:'Constituye tu empresa con bases sólidas.',
+    {q:'Quiero formalizar mi negocio',tipo:'COMERCIAL Y EMPRESARIAL',h:'Constituye tu empresa con bases sólidas.',
      p:'Te ayudamos a elegir el tipo de sociedad, redactar el estatuto y dejar claros los acuerdos entre socios desde el inicio.',
      s:['Definimos tipo de empresa, socios y capital.','Redactamos minuta y estatuto.','Coordinamos la escritura e inscripción.']}
   ];
@@ -852,7 +868,9 @@ button{font:inherit;cursor:pointer;border:0;background:none;color:inherit}
   /* ---------- folios de áreas ---------- */
   var track=$('hTrack');
   track.innerHTML=AREAS.map(function(a){
-    return '<article class="folio-card" data-n="'+a.n+'"><span class="folio">ART. '+a.n+'</span><h3>'+a.t+'</h3><p>'+a.d+'</p><ul>'+a.l.map(function(x){return '<li>'+x+'</li>'}).join('')+'</ul>'+
+    var li=function(l){return '<ul>'+l.map(function(x){return '<li>'+x+'</li>'}).join('')+'</ul>'};
+    return '<article class="folio-card'+(a.g?' ancha':'')+'" data-n="'+a.n+'"><span class="folio">ART. '+a.n+'</span><h3>'+a.t+'</h3><p>'+a.d+'</p>'+
+      (a.g?'<div class="grupos">'+a.g.map(function(g){return '<div class="grp"><h4>'+g.h+'</h4>'+li(g.l)+'</div>'}).join('')+'</div>':li(a.l))+
       '<a class="link" target="_blank" rel="noopener" href="'+wa('Hola, quisiera una consulta sobre '+a.t.toLowerCase()+'.')+'">Consultar este tema <i>→</i></a></article>';
   }).join('')+'<article class="folio-card fin"><span class="folio" style="color:#3a2c12">¿NO ESTÁ TU CASO?</span><h3>Cuéntanoslo igual.</h3><p>Si tu situación no encaja en ninguna materia, escríbenos: te decimos con honestidad si podemos ayudarte.</p><a class="btn btn-tinta" target="_blank" rel="noopener" href="'+wa('Hola, quisiera consultar un caso.')+'">Escribir por WhatsApp</a></article>';
 
@@ -924,7 +942,7 @@ button{font:inherit;cursor:pointer;border:0;background:none;color:inherit}
     if(desk){
       var p=clamp((y-sec.offsetTop)/Math.max(1,dist));
       track.style.transform='translate3d('+(-p*dist)+'px,0,0)';
-      hBar.style.transform='scaleX('+p+')'; hN.textContent='0'+Math.min(7,1+Math.floor(p*7));
+      hBar.style.transform='scaleX('+p+')'; hN.textContent='0'+Math.min(AREAS.length,1+Math.floor(p*AREAS.length));
     }
     if(!RM){
       var r=mt.getBoundingClientRect(), mp=clamp((H*.85-r.top)/(r.height+H*.3)), on=Math.round(mp*words.length);
