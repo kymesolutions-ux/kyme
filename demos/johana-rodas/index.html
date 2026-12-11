@@ -558,6 +558,24 @@ button{font:inherit;cursor:pointer;border:0;background:none;color:inherit}
 .eq-dir-foto::after{border-color:rgba(232,200,140,.10)}
 .b-foto-real img{top:22px!important;bottom:auto!important;height:calc(100% - 104px)!important}
 @media (min-width:561px){.eq-card{grid-template-columns:1fr;gap:18px;align-content:start}.eq-card-foto{min-height:0;height:460px}.eq-card-txt{padding:4px 12px 12px}}
+/* ajustes 11/12: tarjetas de areas sin cortes en cualquier pantalla */
+@media (min-width:981px){
+  .h-track{align-items:stretch}
+  .folio-card,.folio-card.ancha{height:auto;min-height:min(520px,58vh)}
+}
+@media (min-width:1100px){.folio-card.ancha{width:min(calc(var(--n) * 390px),92vw)}}
+@media (min-width:981px) and (max-height:920px){
+  .h-cab{padding-top:86px}
+  .h-cab .cab{margin-bottom:18px;align-items:flex-end}
+  .h-cab .h2{font-size:clamp(34px,3.3vw,46px);line-height:1.05}
+  .h-cab .h2 .ln{display:inline-block;margin-right:.28em}
+  .folio-card,.folio-card.ancha{min-height:0;padding-top:20px;padding-bottom:18px}
+  .folio-card.ancha h3{margin-top:8px}
+  .folio-card.ancha .grupos{margin:10px 0 8px;gap:10px 26px}
+  .folio-card .grp h4{font-size:12.8px;margin-bottom:6px;padding-bottom:6px}
+  .folio-card .grupos ul{font-size:14.6px;gap:3px}
+  .folio-card ul{font-size:15.4px}
+}
 </style>
 <script>document.documentElement.classList.add('js');try{if(sessionStorage.getItem('jr-pre'))document.documentElement.classList.add('sin-pre')}catch(e){}</script>
 </head>
@@ -850,15 +868,15 @@ button{font:inherit;cursor:pointer;border:0;background:none;color:inherit}
         {h:'Actos jurídicos y responsabilidad civil',l:['Nulidad y anulabilidad de actos jurídicos','Indemnización por daños y perjuicios','Resolución y cumplimiento de contratos']},
         {h:'Consultas y procedimientos especiales',l:['Rectificación de partidas','Cambio de nombre']}]},
     {n:'II',t:'Familia',d:'Alimentos, tenencia, divorcio y unión de hecho.',
-     l:['Pensión de alimentos','Tenencia y régimen de visitas','Divorcio y separación','Unión de hecho','Violencia familiar (Ley 30364)']},
+     l:['Pensión de alimentos','Tenencia y régimen de visitas','Divorcio y separación','Unión de hecho','Apoyos y salvaguardias','Violencia familiar (Ley 30364)']},
     {n:'III',t:'Comercial y empresarial',d:'Constitución de empresas, contratos y asesoría empresarial.',
      g:[{h:'Constitución y organización empresarial',l:['Constitución de empresas y sociedades.','Modificación de estatutos y acuerdos societarios.','Transferencia de acciones y participaciones.','Disolución y liquidación de empresas.']},
         {h:'Contratos y operaciones comerciales',l:['Elaboración y revisión de contratos comerciales.','Negociación y formalización de acuerdos.','Asesoría en obligaciones comerciales.']},
         {h:'Asesoría y defensa empresarial',l:['Cobranza de obligaciones comerciales.','Recuperación de créditos.','Solución de controversias comerciales.','Asesoría legal preventiva para empresas.']}]},
     {n:'IV',t:'Notarial y registral',d:'Minutas, sucesiones e inscripciones SUNARP.',
-     g:[{h:'Procedimientos no contenciosos notariales',l:['Divorcio por mutuo acuerdo, sucesión intestada, rectificación de partidas y prescripción adquisitiva de dominio.']},
+     g:[{h:'Procedimientos no contenciosos notariales (Ley 26662)',l:['Asesoría y trámite de divorcio por mutuo acuerdo, sucesión intestada, rectificación de partidas y prescripción adquisitiva de dominio.']},
         {h:'Actos y documentos notariales',l:['Minutas de compraventa, donación y anticipo de legítima.','Elaboración de poderes y revocatoria.','Transferencias de bienes y formalización de actos jurídicos.']},
-        {h:'Gestión registral – SUNARP',l:['Inscripción de actos y derechos.','Saneamiento y rectificación registral.','Independización y subdivisión de predios.','Levantamiento de observaciones registrales.','Inscripción y levantamiento de cargas y gravámenes.']}]},
+        {h:'Gestión registral e inmobiliaria – SUNARP',l:['Asesoría en trámites registrales e inmobiliarios.','Saneamiento físico-legal y rectificación de partidas.','Independización y subdivisión de inmuebles.','Subsanación de observaciones registrales.','Levantamiento y cancelación de cargas y gravámenes.']}]},
     {n:'V',t:'Penal',d:'Defensa penal y representación de agraviados.',
      l:['Violencia contra las mujeres e integrantes del grupo familiar.','Omisión de asistencia familiar.','Defensa y representación de investigados y agraviados.','Asesoría en investigaciones policiales y fiscales.']}
   ];
