@@ -949,7 +949,7 @@ button{font:inherit;cursor:pointer;border:0;background:none;color:inherit}
   var sec=$('areas'), hN=$('hN'), hBar=$('hBar'), tl=$('tl'), tlI=$('tlI'), pasos=tl.querySelectorAll('.paso');
   var desk=false, dist=0;
   function mide(){
-    desk=innerWidth>980 && !RM;
+    desk=innerWidth>980;
     if(desk){track.style.transform='';dist=Math.max(0,track.scrollWidth-innerWidth);sec.style.height=(innerHeight+dist)+'px'}
     else{sec.style.height='';track.style.transform=''}
   }
@@ -958,7 +958,7 @@ button{font:inherit;cursor:pointer;border:0;background:none;color:inherit}
     top.classList.toggle('solid',y>40); waF.classList.toggle('ve',y>H*.6);
     prog.style.transform='scaleX('+clamp(y/Math.max(1,document.documentElement.scrollHeight-H))+')';
     if(desk){
-      var p=clamp((y-sec.offsetTop)/Math.max(1,dist));
+      var p=clamp((y-(sec.getBoundingClientRect().top+y))/Math.max(1,dist));
       track.style.transform='translate3d('+(-p*dist)+'px,0,0)';
       hBar.style.transform='scaleX('+p+')'; hN.textContent='0'+Math.min(AREAS.length,1+Math.floor(p*AREAS.length));
     }
