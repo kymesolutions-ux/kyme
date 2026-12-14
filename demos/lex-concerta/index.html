@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Lex Concerta · Centro de Conciliación Extrajudicial en Comas</title>
-<meta name="description" content="Centro de Conciliación Extrajudicial Lex Concerta en Comas, Lima. Resuelve tu conflicto de familia, civil o de contrataciones con el Estado sin llegar a juicio. WhatsApp 967 228 977.">
+<title>Lex Concerta · Conciliación Extrajudicial en Comas</title>
+<meta name="description" content="Centro de Conciliación Extrajudicial en Comas, Lima. Resuelve conflictos de familia, civiles y con el Estado sin llegar a juicio. WhatsApp 967 228 977.">
 <meta name="robots" content="noindex">
 <meta name="theme-color" content="#ffffff">
 <link rel="icon" href="img/favicon.png">
@@ -12,12 +12,17 @@
 <meta property="og:type" content="website">
 <meta property="og:title" content="Lex Concerta · Centro de Conciliación Extrajudicial">
 <meta property="og:description" content="Resuelve tu conflicto sin llegar a juicio. Av. Túpac Amaru 5379, Comas. WhatsApp 967 228 977.">
-<meta property="og:image" content="img/og.jpg">
+<meta property="og:image" content="https://kymesolutions.dpdns.org/demos/lex-concerta/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:url" content="https://kymesolutions.dpdns.org/demos/lex-concerta/">
+<meta property="og:locale" content="es_PE">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Marcellus&family=Cinzel:wght@500;600;700&family=Playfair+Display:wght@500;600;700&family=Oswald:wght@500;600&family=Great+Vibes&family=Albert+Sans:wght@300;400;500;600;700&family=Archivo:wdth,wght@125,600;125,700&display=swap">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"LegalService","name":"Centro de Conciliación Extrajudicial Lex Concerta","image":"img/fachada.webp","telephone":["+51967228977","+5117482706"],"email":"lexconcerta@gmail.com","address":{"@type":"PostalAddress","streetAddress":"Av. Túpac Amaru 5379, Urb. Huaquillay II Etapa","addressLocality":"Comas","addressRegion":"Lima","addressCountry":"PE"},"areaServed":"Lima Norte"}
+{"@context":"https://schema.org","@type":"LegalService","name":"Centro de Conciliación Extrajudicial Lex Concerta","image":"https://kymesolutions.dpdns.org/demos/lex-concerta/img/fachada.webp","url":"https://kymesolutions.dpdns.org/demos/lex-concerta/","telephone":["+51967228977","+5117482706"],"email":"lexconcerta@gmail.com","address":{"@type":"PostalAddress","streetAddress":"Av. Túpac Amaru 5379, Urb. Huaquillay II Etapa","addressLocality":"Comas","addressRegion":"Lima","addressCountry":"PE"},"areaServed":"Lima Norte"}
 </script>
 <style>
 :root{
@@ -41,10 +46,12 @@ a{color:inherit}
 h1,h2,h3{margin:0;font-weight:400;text-wrap:balance}
 p{margin:0}
 ::selection{background:var(--gold-hi);color:var(--navy-4)}
-:focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:6px}
+:focus-visible{outline:3px solid var(--gold-lo);outline-offset:3px;border-radius:6px}
 ::-webkit-scrollbar{width:10px}::-webkit-scrollbar-track{background:var(--navy-4)}::-webkit-scrollbar-thumb{background:var(--gold-lo);border-radius:99px;border:2px solid var(--navy-4)}
 .wrap{max-width:1240px;margin:0 auto;padding-left:var(--gl);padding-right:var(--gr)}
-.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.burger .i-cerrar,.burger.x .i-abrir{display:none}.burger.x .i-cerrar{display:block}
+.salto:focus{position:fixed;left:16px;top:16px;width:auto;height:auto;clip:auto;z-index:200;background:#fff;color:var(--navy-3);padding:12px 18px;border-radius:10px;box-shadow:0 10px 30px -10px rgba(0,0,0,.4);font-weight:600}
 .sello-txt{font-family:var(--wide);font-stretch:125%;font-weight:700;letter-spacing:.18em;text-transform:uppercase;font-size:11.5px}
 
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:.6em;min-height:54px;padding:0 28px;border-radius:999px;font-family:var(--sans);font-weight:600;font-size:15.5px;text-decoration:none;border:0;cursor:pointer;transition:transform .45s var(--ease),box-shadow .45s var(--ease),background .3s,color .3s;white-space:nowrap}
@@ -63,7 +70,8 @@ p{margin:0}
 .marca{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--on-navy)}
 .marca img{height:44px;width:auto}
 .marca b{display:block;font-family:var(--wide);font-stretch:125%;font-weight:700;font-size:15px;letter-spacing:.1em;line-height:1;background:var(--gold-grad);-webkit-background-clip:text;background-clip:text;color:transparent}
-.marca small{display:block;font-size:10px;letter-spacing:.22em;text-transform:uppercase;color:var(--on-navy-2);margin-top:5px}
+.menu a{white-space:nowrap}
+.marca small{display:block;white-space:nowrap;font-size:10.5px;letter-spacing:.22em;text-transform:uppercase;color:var(--on-navy-2);margin-top:5px}
 .menu{display:flex;gap:2px;list-style:none;margin:0;padding:0}
 .menu a{display:block;padding:10px 13px;color:var(--on-navy);text-decoration:none;font-size:14.5px;font-weight:500;position:relative}
 .menu a::after{content:"";position:absolute;left:13px;right:13px;bottom:4px;height:1px;background:var(--gold);transform:scaleX(0);transform-origin:left;transition:transform .45s var(--ease)}
@@ -71,9 +79,10 @@ p{margin:0}
 .nav .btn{min-height:46px;padding:0 20px;font-size:14.5px}
 .burger{display:none;width:46px;height:46px;border-radius:50%;border:1px solid rgba(255,255,255,.3);background:rgba(255,255,255,.06);color:var(--on-navy);cursor:pointer}
 .burger svg{width:22px;height:22px;margin:auto}
-@media (max-width:1060px){.menu{display:none}.burger{display:grid}
+@media (max-width:1240px){.menu{display:none}.burger{display:grid}
   .menu.abierto{display:flex;flex-direction:column;position:fixed;inset:70px 0 auto;background:var(--navy-4);padding:10px var(--gr) 24px var(--gl);box-shadow:0 30px 40px -20px #000}
   .menu.abierto a{font-size:19px;font-family:var(--serif);padding:15px 4px;border-bottom:1px solid rgba(255,255,255,.08)}}
+@media (max-width:380px){.marca b{font-size:12.5px;letter-spacing:.06em}.marca img{height:34px!important}}
 @media (max-width:560px){.nav .btn span{display:none}.nav .btn{padding:0 14px}.marca small{display:none}.marca img{height:38px}}
 
 .hero{position:relative;min-height:max(700px,100svh);color:var(--on-navy);display:flex;align-items:center;overflow:hidden;background:var(--navy-4);isolation:isolate}
@@ -139,7 +148,7 @@ p{margin:0}
 .rv{transition:opacity 1s var(--ease),transform 1s var(--ease)}
 .js .rv:not(.in){opacity:.001;transform:translateY(30px)}
 .d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}.d4{transition-delay:.32s}
-@media (prefers-reduced-motion:reduce){.js .rv:not(.in){opacity:1;transform:none}*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.js .rv:not(.in){opacity:1;transform:none}*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
 
 #nosotros{overflow-x:clip}
 .manif-grid{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);gap:clamp(40px,6vw,96px);align-items:center}
@@ -150,7 +159,7 @@ p{margin:0}
 .manif-foto::before{content:"";position:absolute;inset:-18px 18px 18px -18px;border:1px solid var(--gold);border-radius:236px 236px 24px 24px;opacity:.55}
 .sello-grande{position:absolute;right:-34px;bottom:46px;width:132px;aspect-ratio:1;border-radius:50%;background:var(--navy-3);display:grid;place-items:center;box-shadow:0 20px 40px -14px rgba(0,0,0,.5)}
 .sello-grande svg{position:absolute;inset:0;width:100%;height:100%;animation:gira 40s linear infinite}
-.sello-grande text{font-family:var(--wide);font-stretch:125%;font-weight:700;font-size:10.5px;letter-spacing:3.2px;fill:var(--gold-hi)}
+.sello-grande text{font-family:var(--wide);font-stretch:125%;font-weight:700;font-size:9.6px;letter-spacing:1px;fill:var(--gold-hi)}
 .sello-grande img{width:46%;position:relative}
 .manif-txt blockquote{margin:0;font-family:var(--serif);font-size:clamp(28px,3vw,42px);line-height:1.22;color:var(--navy-3)}
 .manif-txt blockquote em{font-style:normal;color:var(--gold-lo)}
@@ -207,13 +216,13 @@ p{margin:0}
 @media (max-width:620px){.mat-nav{grid-template-columns:1fr}.mat-btn{grid-template-columns:auto 1fr;padding:14px 16px}.mat-btn .ic{width:44px;height:44px}.mat-lista{grid-template-columns:1fr}}
 
 .acta-sec{background:var(--navy-2);color:var(--on-navy);overflow:hidden}
-.acta-sec::before{content:"";position:absolute;inset:0;background:url("img/despacho.webp") center/cover;opacity:.14;filter:grayscale(1)}
+.acta-sec::before{content:"";position:absolute;inset:0;background:url("img/despacho-bg.webp") center/cover;opacity:.14;filter:grayscale(1)}
 .acta-sec::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--navy-3) 0%,rgba(30,39,56,.92) 45%,rgba(38,49,74,.82) 100%)}
 .acta-sec .wrap{position:relative;z-index:1}
 .acta-grid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(40px,6vw,90px);align-items:center}
 .acta-txt>p{color:var(--on-navy-2);font-weight:300;font-size:18px;margin:22px 0 30px;max-width:46ch}
-.casos{display:flex;flex-wrap:wrap;gap:10px}
-.casos button{font:inherit;font-size:14.5px;font-weight:500;color:var(--on-navy);background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.2);padding:11px 18px;border-radius:999px;cursor:pointer;transition:all .35s var(--ease);min-height:44px}
+.casos{display:flex;flex-wrap:wrap;gap:8px}
+.casos button{font:inherit;font-size:14.5px;font-weight:500;color:var(--on-navy);background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.2);padding:10px 15px;border-radius:999px;cursor:pointer;transition:all .35s var(--ease);min-height:44px}
 .casos button:hover{border-color:var(--gold-hi)}
 .casos button[aria-pressed="true"]{background:var(--gold-grad);color:#1b1608;border-color:transparent}
 .mesa{position:relative}
@@ -222,7 +231,7 @@ p{margin:0}
 .acta::before{content:"";position:absolute;inset:10px;border:1px solid rgba(194,143,44,.45);border-radius:4px;pointer-events:none}
 .acta::after{content:"";position:absolute;inset:14px;border:1px solid rgba(194,143,44,.2);border-radius:3px;pointer-events:none}
 .acta-hoja2{position:absolute;inset:14px -14px -14px 14px;background:#dfe3e9;border-radius:8px;transform:rotate(2.4deg);box-shadow:0 30px 50px -30px rgba(0,0,0,.6)}
-.ejemplo{position:absolute;top:-13px;left:40px;background:var(--gold-grad);color:#1b1608;padding:5px 13px;border-radius:99px;font-size:10.5px}
+.ejemplo{position:absolute;top:-13px;left:40px;background:var(--gold-grad);color:#1b1608;padding:5px 13px;border-radius:99px;font-size:11.5px}
 .acta-cab{display:grid;grid-template-columns:auto 1fr;gap:18px;align-items:center;padding-bottom:18px;border-bottom:1px solid rgba(49,62,86,.25)}
 .acta-cab img{width:76px}
 .acta-cab b{display:block;font-family:var(--serif);font-weight:400;font-size:26px;color:var(--navy-3);line-height:1.1}
@@ -239,7 +248,7 @@ p{margin:0}
 .huella path{fill:none;stroke:var(--navy);stroke-width:1.1;opacity:.7}
 .firma span{width:100%;border-top:1px solid var(--ink-2);padding-top:6px;font-size:12px;color:var(--ink-2);text-align:center}
 .estampa{width:96px;height:96px;opacity:0;transform:scale(1.7) rotate(-20deg)}
-.estampa text{font-family:var(--wide);font-stretch:125%;font-weight:700;font-size:9.4px;letter-spacing:2px;fill:var(--gold-lo)}
+.estampa text{font-family:var(--wide);font-stretch:125%;font-weight:700;font-size:8.2px;letter-spacing:.6px;fill:var(--gold-lo)}
 .acta.firmada .huella{opacity:1;transform:none}
 .acta.firmada .estampa{animation:estampa .6s var(--ease) .3s forwards}
 @keyframes estampa{0%{opacity:0;transform:scale(1.7) rotate(-20deg)}60%{opacity:1;transform:scale(.92) rotate(-8deg)}100%{opacity:.95;transform:scale(1) rotate(-11deg)}}
@@ -277,9 +286,12 @@ p{margin:0}
 .foto figcaption span{font-size:12px;color:var(--gold-hi);letter-spacing:.12em;text-transform:uppercase}
 .g1{grid-column:1/8;grid-row:span 3}.g2{grid-column:8/13;grid-row:span 3}
 .g3{grid-column:1/5;grid-row:span 2}.g4{grid-column:5/7;grid-row:span 2}.g5{grid-column:7/9;grid-row:span 2}.g6{grid-column:9/13;grid-row:span 2}
-@media (max-width:880px){.galeria{grid-template-columns:1fr 1fr;grid-auto-rows:150px}.g1,.g2{grid-column:1/3;grid-row:span 2}.g3,.g4,.g5,.g6{grid-column:span 1;grid-row:span 2}.foto figcaption span{display:none}.foto figcaption{left:14px;bottom:12px}}
+@media (max-width:880px){.galeria{grid-template-columns:1fr 1fr;grid-auto-rows:150px}.g1,.g2{grid-column:1/3;grid-row:span 2}.g3{grid-column:1/3;grid-row:span 2}.g4,.g5{grid-column:span 1;grid-row:span 2}.g6{grid-column:1/3;grid-row:span 2}.g3 img{object-position:50% 0!important}.foto figcaption span{display:none}.foto figcaption{left:14px;bottom:12px}}
 .visor{position:fixed;inset:0;z-index:90;background:rgba(14,19,29,.94);display:grid;place-items:center;padding:30px;opacity:0;pointer-events:none;transition:opacity .4s}
 .visor.on{opacity:1;pointer-events:auto}
+.visor[hidden]{display:none}
+html:not(.js) .mat-nav{display:none}.mat-noscript{display:grid;gap:28px}.nojs-nota{margin-top:12px;font-size:15px;color:var(--ink-2)}.nojs-nota a{color:var(--gold-lo);font-weight:600}
+body.fijo{overflow:hidden}
 .visor img{max-height:86vh;border-radius:14px;box-shadow:0 40px 80px -30px #000}
 .visor button{position:absolute;top:max(18px,env(safe-area-inset-top,0px));right:var(--gr);width:48px;height:48px;border-radius:50%;border:1px solid rgba(255,255,255,.3);background:transparent;color:#fff;font-size:24px;cursor:pointer}
 
@@ -302,13 +314,14 @@ details p{padding:0 56px 26px 2px;color:var(--ink-2);font-weight:300}
 .cta{position:relative;color:var(--on-navy);overflow:hidden;isolation:isolate}
 .cta img.fondo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;object-position:50% 40%}
 .cta::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(22,29,43,.96),rgba(30,39,56,.86) 55%,rgba(30,39,56,.72))}
-.cta-in{display:grid;grid-template-columns:minmax(0,1.1fr) auto;gap:30px;align-items:center;padding:clamp(70px,8vw,110px) 0}
+.cta-in{display:grid;grid-template-columns:minmax(0,1.1fr) auto;gap:30px;align-items:center;padding-top:clamp(70px,8vw,110px);padding-bottom:clamp(70px,8vw,110px)}
 .cta h2{font-family:var(--serif);font-size:clamp(34px,4vw,56px);line-height:1.06}
 .cta h2 em{font-style:normal;color:var(--gold-hi)}
 .cta p{color:var(--on-navy-2);margin-top:14px;font-weight:300;font-size:18px}
-@media (max-width:820px){.cta-in{grid-template-columns:1fr}}
+@media (max-width:820px){.cta-in{grid-template-columns:1fr}.cta-in>.btn{justify-self:start}}
 .contacto{background:var(--navy-4);color:var(--on-navy)}
 .con-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:50px 70px;align-items:start}
+@media (min-width:921px){.con-grid .form{position:sticky;top:96px}}
 @media (max-width:920px){.con-grid{grid-template-columns:1fr}}
 .datos{display:grid;gap:12px;margin:30px 0 0}
 .dato{display:grid;grid-template-columns:52px 1fr;gap:16px;align-items:center;padding:16px 18px;border-radius:16px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.07);text-decoration:none;transition:background .3s,border-color .3s}
@@ -319,7 +332,7 @@ a.dato:hover{background:rgba(194,143,44,.08);border-color:rgba(194,143,44,.4)}
 .dato span span{display:block;font-size:16.5px;color:var(--on-navy);margin-top:2px}
 .dato em{display:block;font-style:normal;color:var(--on-navy-2);font-size:14px}
 .mapa{margin-top:16px;border-radius:18px;overflow:hidden;height:260px;border:1px solid rgba(255,255,255,.08)}
-.mapa iframe{width:100%;height:100%;border:0}
+.mapa{position:relative;background:#fbf8f1}.mapa iframe{position:relative;z-index:1;width:100%;height:100%;border:0}.mapa-alt{position:absolute;inset:0;display:grid;place-content:center;gap:6px;text-align:center;padding:20px;color:var(--ink-2);font-size:15px}.mapa-alt b{font-family:var(--serif);font-size:20px;color:var(--ink)}.mapa-alt a{color:var(--gold-lo);font-weight:600}
 .form{background:var(--paper);color:var(--ink);border-radius:24px;padding:clamp(26px,3vw,42px);box-shadow:0 50px 80px -40px rgba(0,0,0,.7);position:relative}
 .form::before{content:"";position:absolute;inset:10px;border:1px solid rgba(194,143,44,.35);border-radius:16px;pointer-events:none}
 .form h3{font-family:var(--serif);font-size:32px;color:var(--navy-3)}
@@ -328,6 +341,7 @@ a.dato:hover{background:rgba(194,143,44,.08);border-color:rgba(194,143,44,.4)}
 .campo label{font-size:14px;font-weight:600;color:var(--navy-3)}
 .campo input,.campo select,.campo textarea{font:inherit;font-size:16px;color:var(--ink);background:#fff;border:1px solid rgba(49,62,86,.25);border-radius:12px;padding:13px 15px;min-height:52px;width:100%;transition:border-color .2s,box-shadow .2s}
 .campo textarea{min-height:110px;resize:vertical}
+.campo select{-webkit-appearance:none;appearance:none;padding-right:44px;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%238f5e12' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E") no-repeat right 16px center/18px}
 .campo input:focus,.campo select:focus,.campo textarea:focus{outline:none;border-color:var(--gold);box-shadow:0 0 0 4px rgba(194,143,44,.18)}
 .campo .error{display:none;font-size:13.5px;color:#b3261e}
 .campo.mal input{border-color:#b3261e}.campo.mal .error{display:block}
@@ -336,13 +350,17 @@ a.dato:hover{background:rgba(194,143,44,.08);border-color:rgba(194,143,44,.4)}
 .pie{background:var(--navy-4);color:var(--on-navy-2);padding:0 0 calc(36px + env(safe-area-inset-bottom,0px))}
 .pie-top{display:grid;grid-template-columns:auto 1fr;gap:40px;align-items:center;padding:56px 0 40px;border-top:1px solid rgba(194,143,44,.2)}
 .pie-top img{width:230px}
-.pie-top p{font-family:var(--serif);font-size:clamp(22px,2.4vw,32px);color:var(--on-navy);line-height:1.25;text-align:right}
+.pie-top p{text-wrap:balance;font-family:var(--serif);font-size:clamp(22px,2.4vw,32px);color:var(--on-navy);line-height:1.25;text-align:right}
 .pie-top p em{font-style:normal;color:var(--gold-hi)}
 .pie-bot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;font-size:13.5px;padding-top:24px;border-top:1px solid rgba(255,255,255,.07)}
-.pie-bot a{color:var(--on-navy)}
+.pie-bot a{color:var(--on-navy);text-decoration:none;display:inline-block;padding:12px 0;background:linear-gradient(var(--gold),var(--gold)) 0 calc(100% - 9px)/0 1px no-repeat;transition:background-size .35s}
+.pie-bot a:hover,.pie-bot a:focus-visible{background-size:100% 1px;color:var(--gold-hi)}
+.pie-bot{align-items:center}
 @media (max-width:760px){.pie-top{grid-template-columns:1fr;justify-items:center}.pie-top p{text-align:center}}
 .wa{position:fixed;right:var(--gr);bottom:max(20px,env(safe-area-inset-bottom,0px));z-index:50;width:62px;height:62px;border-radius:50%;background:#1fa855;color:#fff;display:grid;place-items:center;box-shadow:0 16px 30px -10px rgba(0,0,0,.5);transition:transform .4s var(--ease)}
-.wa:hover{transform:scale(1.08)}
+.js .wa:not(.ver){opacity:0;visibility:hidden;pointer-events:none;transform:scale(.8)!important}.wa.ver{opacity:1;pointer-events:auto;transform:none!important}.wa.ver:hover{transform:scale(1.08)!important}
+@media (max-width:760px){.wa{width:54px;height:54px}.wa svg{width:27px;height:27px}}
+@media (max-width:1100px){.pie{padding-bottom:calc(96px + env(safe-area-inset-bottom,0px))}}
 .wa svg{width:31px;height:31px}
 .wa::before{content:"";position:absolute;inset:0;border-radius:50%;border:2px solid #1fa855;animation:onda 2.4s ease-out infinite}
 @keyframes onda{to{transform:scale(1.6);opacity:0}}
@@ -356,7 +374,7 @@ html:not(.js) .tachado::after{transform:scaleX(1) rotate(-4deg)}
 
 /* ---------- BALANZA (escena con scroll) ---------- */
 .balanza-sec{background:var(--paper);position:relative}
-.balanza-pin{height:260vh;position:relative}
+.balanza-pin{height:215vh;position:relative}
 .balanza-vista{position:sticky;top:0;height:100svh;display:grid;align-items:center;overflow:hidden}
 .balanza-grid{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(30px,5vw,80px);align-items:center}
 .fases{list-style:none;margin:34px 0 0;padding:0;display:grid;gap:6px}
@@ -368,6 +386,7 @@ html:not(.js) .tachado::after{transform:scaleX(1) rotate(-4deg)}
 .escena{position:relative}
 .escena svg{width:100%;height:auto;display:block;overflow:visible}
 .escena .viga{transition:none}
+@media (max-width:900px){.escena .lbl{font-size:25px!important}.escena .lbl2{font-size:20px!important}}
 .escena .lbl{font-family:var(--sans);font-size:15px;font-weight:600;fill:var(--navy-3);text-anchor:middle}
 .escena .lbl2{font-family:var(--sans);font-size:12px;fill:var(--ink-2);text-anchor:middle;letter-spacing:.08em;text-transform:uppercase}
 .escena .acuerdo{opacity:0;transform-box:fill-box;transform-origin:center;transform:scale(1.6) rotate(-14deg);transition:opacity .4s,transform .6s var(--ease)}
@@ -375,7 +394,7 @@ html:not(.js) .tachado::after{transform:scaleX(1) rotate(-4deg)}
 .escena .peso{transition:transform .2s linear}
 .progreso{position:absolute;left:0;right:0;bottom:-24px;height:2px;background:var(--line);border-radius:2px;overflow:hidden}
 .progreso i{display:block;height:100%;background:var(--gold-grad);transform-origin:left;transform:scaleX(var(--p,0))}
-@media (max-width:900px){.balanza-pin{height:240vh}.balanza-grid{grid-template-columns:1fr;gap:16px}.balanza-vista .h2{font-size:32px}.fases{margin-top:14px}.fases li{padding:8px 0}.fases li:not(.on){display:none}.fases p{font-size:14.5px}}
+@media (max-width:900px){.balanza-pin{height:200vh}.balanza-grid{grid-template-columns:1fr;gap:16px}.balanza-vista .h2{font-size:32px}.fases{margin-top:14px}.fases li{padding:8px 0}.fases li:not(.on){display:none}.fases p{font-size:14.5px}}
 @media (prefers-reduced-motion:reduce){.balanza-pin{height:auto}.balanza-vista{position:static;height:auto;padding:90px 0}.fases li{opacity:1}}
 
 /* ---------- COMPARATIVA ---------- */
@@ -393,8 +412,10 @@ html:not(.js) .tachado::after{transform:scaleX(1) rotate(-4deg)}
 .barra-t i{display:block;height:100%;border-radius:99px;transform-origin:left;transform:scaleX(0);transition:transform 1.6s var(--ease) .3s}
 .col-j .barra-t i{background:#7d879b;width:100%}
 .col-c .barra-t i{background:var(--gold-grad);width:14%}
-.tabla-c.in .barra-t i{transform:scaleX(1)}
+.tabla-c.in .barra-t i,html:not(.js) .barra-t i{transform:scaleX(1)}
 .tabla-c .mark{display:inline-flex;align-items:center;gap:10px;font-size:16px}
+.tabla-c .col-j>span:not(.barra-t),.tabla-c .col-c>span:not(.barra-t){font-size:16px}
+@media (max-width:760px){.tabla-c .col-j>span:not(.barra-t),.tabla-c .col-c>span:not(.barra-t),.tabla-c .mark{font-size:14.5px!important}}
 .tabla-c .mark svg{width:20px;height:20px;flex:none}
 .col-j .mark svg{stroke:#7d879b}.col-c .mark svg{stroke:var(--gold-hi)}
 @media (max-width:760px){.tabla-c{grid-template-columns:1fr 1fr}.tabla-c .crit{grid-column:1/-1;padding-bottom:4px;background:rgba(255,255,255,.03)}.tabla-c .th.vacio{display:none}.tabla-c>div{padding:16px 16px}.tabla-c .th{font-size:21px}.tabla-c .mark{font-size:14.5px}}
@@ -409,6 +430,7 @@ html:not(.js) .tachado::after{transform:scaleX(1) rotate(-4deg)}
 .caja input{flex:1;min-width:0;background:transparent;border:0;outline:none;color:#fff;font:inherit;font-size:clamp(18px,1.8vw,24px);font-weight:300;padding:8px 0}
 .caja input::placeholder{color:rgba(238,241,246,.45)}
 .caja:focus-within{border-bottom-color:var(--gold-hi)}
+.buscador .caja:focus-within{border-bottom-color:var(--navy-3);box-shadow:0 2px 0 var(--navy-3)}
 .sugerencias{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px;min-height:46px}
 .sugerencias a{display:inline-flex;align-items:center;gap:10px;padding:11px 16px;border-radius:999px;background:rgba(255,255,255,.07);border:1px solid rgba(194,143,44,.4);color:var(--on-navy);text-decoration:none;font-size:15px;font-weight:500;transition:background .3s,transform .4s var(--ease);animation:aparece .5s var(--ease) both}
 .sugerencias a:hover{background:var(--gold);color:#1b1608;transform:translateY(-2px)}
@@ -417,7 +439,8 @@ html:not(.js) .tachado::after{transform:scaleX(1) rotate(-4deg)}
 .sugerencias .vacio{color:var(--on-navy-2);font-size:15px;align-self:center}
 .sugerencias .vacio a{display:inline;padding:0;border:0;background:none;color:var(--gold-hi);text-decoration:underline;animation:none}
 .ejemplos{margin-top:14px;font-size:14px;color:var(--on-navy-2)}
-.ejemplos button{font:inherit;font-size:14px;color:var(--gold-hi);background:none;border:0;padding:4px 2px;cursor:pointer;text-decoration:underline;text-decoration-color:rgba(242,210,122,.4);text-underline-offset:3px;min-height:32px}
+.ejemplos{display:flex;flex-wrap:wrap;align-items:center;gap:8px}.ejemplos .sep{display:none}
+.ejemplos button{font:inherit;font-size:14px;color:var(--gold-lo)!important;background:#fff;border:1px solid rgba(194,143,44,.5);border-radius:999px;padding:8px 14px;cursor:pointer;min-height:44px;transition:border-color .3s,background .3s}.ejemplos button:hover{border-color:var(--gold-lo);background:#fbf7ee}
 
 /* hero centrado (v3) */
 .hero{flex-direction:column;justify-content:center}
@@ -443,7 +466,7 @@ html:not(.js) .tachado::after{transform:scaleX(1) rotate(-4deg)}
 .val-dos{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(40px,6vw,100px);align-items:start;position:relative}
 .val-cab{position:sticky;top:120px}
 .val-cab p{color:var(--on-navy-2);font-weight:300;margin-top:20px;max-width:40ch}
-.val-cab img{width:140px;margin-top:40px;opacity:.9}
+.val-cab img{width:210px;margin-top:40px}
 .val-lista{list-style:none;margin:0;padding:0;counter-reset:v}
 .val-lista li{display:grid;grid-template-columns:64px minmax(0,.9fr) minmax(0,1.1fr);gap:24px;align-items:center;padding:30px 0;border-top:1px solid rgba(194,143,44,.22);transition:padding .5s var(--ease)}
 .val-lista li:last-child{border-bottom:1px solid rgba(194,143,44,.22)}
@@ -487,10 +510,11 @@ body{background:#fff}
 /* nav */
 .nav .marca{color:var(--navy-3)}
 .marca small{color:var(--ink-2)}
+.marca b{background:linear-gradient(180deg,#d9a83c 0%,#a26d16 55%,#774908 100%)!important;-webkit-background-clip:text!important;background-clip:text!important;white-space:nowrap}
 .menu a{color:var(--navy-3)}
 .nav.solida{background:rgba(255,255,255,.95);box-shadow:0 1px 0 rgba(194,143,44,.6),0 10px 30px -20px rgba(30,39,56,.35)}
 .burger{border-color:rgba(49,62,86,.3);background:#fff;color:var(--navy-3)}
-@media (max-width:1060px){.menu.abierto{background:#fff;box-shadow:0 30px 40px -20px rgba(30,39,56,.35);border-bottom:2px solid var(--gold)}.menu.abierto a{border-bottom-color:var(--line)}}
+@media (max-width:1240px){.menu.abierto{background:#fff;box-shadow:0 30px 40px -20px rgba(30,39,56,.35);border-bottom:2px solid var(--gold)}.menu.abierto a{border-bottom-color:var(--line)}}
 .btn-linea{color:var(--navy-3);box-shadow:inset 0 0 0 1.5px var(--gold);background:#fff}
 .btn-linea:hover{background:var(--navy-3);color:#fff;transform:translateY(-2px)}
 /* hero */
@@ -508,6 +532,7 @@ body{background:#fff}
 .hero-centro{font-family:var(--cond);font-weight:600;text-transform:uppercase;color:var(--navy-3);font-size:clamp(17px,1.7vw,25px);letter-spacing:.04em;line-height:1.1}
 .hero-marca{font-family:var(--cinzel);font-weight:700;font-size:clamp(44px,7vw,104px);line-height:1;letter-spacing:.02em;background:var(--gold-txt);-webkit-background-clip:text;background-clip:text;color:transparent;margin:4px 0 12px}
 .hero-lema{display:flex;align-items:center;gap:16px;color:var(--navy-3);font-size:clamp(11px,.95vw,13.5px);letter-spacing:.26em;text-transform:uppercase;line-height:1.7;font-weight:500}
+@media (max-width:800px){.hero-lema br{display:none}.hero-lema span{text-wrap:balance}}
 .hero-lema i{width:clamp(30px,6vw,90px);height:1.5px;background:var(--gold);flex:none}
 .hero-claro h1{color:var(--navy-3);font-size:clamp(30px,3.6vw,54px);margin-top:28px}
 .hero-claro h1 em{background:var(--gold-txt);-webkit-background-clip:text;background-clip:text;color:transparent}
@@ -523,7 +548,7 @@ body{background:#fff}
 .aro-ic{width:52px;height:52px;flex:none;border-radius:50%;display:grid;place-items:center;border:1.5px solid var(--gold);background:radial-gradient(circle,#fffaf0,#f3e7cc)}
 .hero-claro .hero-barra svg,.aro-ic svg{width:26px;height:26px;stroke:var(--gold-lo);fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
 @media (max-width:1100px){.hero-frase,.esquina{display:none}}
-@media (max-width:800px){.hero-claro .hero-barra{background:#fff;position:relative}.hero-claro .hero-barra .wrap>div+div{border-left:0;border-top:1px solid rgba(194,143,44,.3)}.sw-a{width:46vw;height:24vw}.sw-b{display:none}.hero-claro .hero-c{padding-bottom:56px;padding-top:100px}.marco-oro{inset:8px}.hero-lema{letter-spacing:.14em;gap:10px}.hero-marca{font-size:clamp(30px,9.6vw,60px);white-space:nowrap}.hero-centro{font-size:clamp(14px,4.2vw,20px)}}
+@media (max-width:800px){.hero-claro .hero-barra{background:#fff;position:relative;align-self:stretch;width:100%}.hero-claro .hero-barra .wrap>div+div{border-left:0;border-top:1px solid rgba(194,143,44,.3)}.sw-a{width:46vw;height:24vw}.sw-b{display:none}.hero-claro .hero-c{padding-bottom:56px;padding-top:100px}.marco-oro{inset:8px}.hero-lema{letter-spacing:.14em;gap:10px}.hero-marca{font-size:clamp(30px,9.6vw,60px);white-space:nowrap}.hero-centro{font-size:clamp(14px,4.2vw,20px)}}
 /* cinta */
 .cinta{background:var(--navy-3);color:#fff;border-top:2px solid var(--gold);border-bottom:2px solid var(--gold)}
 .cinta span{color:var(--gold-hi)}.cinta span::after{background:var(--gold);opacity:1}
@@ -541,7 +566,7 @@ body{background:#fff}
 .val-lista h3{color:var(--navy-3)}.val-lista p{color:var(--ink-2)}
 /* comparativa clara */
 .compara{background:#fff;color:var(--ink)}
-.compara::before{background:radial-gradient(45% 60% at 0% 100%,rgba(194,143,44,.1),transparent 70%)}
+.compara::before{background:none}
 .tabla-c{border:1.5px solid var(--gold);box-shadow:0 40px 70px -50px rgba(30,39,56,.5)}
 .tabla-c>div{border-top-color:rgba(49,62,86,.1)}
 .tabla-c .crit{color:var(--gold-lo);background:#fbf8f1}
@@ -557,7 +582,7 @@ body{background:#fff}
 .buscador label{color:var(--navy-3)}
 .buscador label em{background:var(--gold-txt);-webkit-background-clip:text;background-clip:text;color:transparent}
 .caja svg{stroke:var(--gold-lo)}
-.caja input{color:var(--navy-3)}.caja input::placeholder{color:rgba(49,62,86,.45)}
+.caja input{color:var(--navy-3)}.caja input::placeholder{color:rgba(49,62,86,.62)}
 .sugerencias a{background:#fff;color:var(--navy-3);border-color:var(--gold)}
 .sugerencias a small{color:var(--gold-lo)}
 .sugerencias .vacio,.ejemplos{color:var(--ink-2)}
@@ -630,7 +655,7 @@ a.dato:hover{background:#fbf8f1;border-color:var(--gold)}
 .con-curva{position:relative;overflow:hidden}
 .con-curva::after{content:"";position:absolute;width:clamp(200px,26vw,430px);height:clamp(110px,14vw,240px);background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 340' preserveAspectRatio='none'%3E%3Cdefs%3E%3ClinearGradient id='n' x1='0' x2='1' y1='0' y2='1'%3E%3Cstop offset='0' stop-color='%232c3a57'/%3E%3Cstop offset='1' stop-color='%23141b2a'/%3E%3C/linearGradient%3E%3ClinearGradient id='g' x1='0' x2='1'%3E%3Cstop offset='0' stop-color='%23f9e39b'/%3E%3Cstop offset='.5' stop-color='%23c28f2c'/%3E%3Cstop offset='1' stop-color='%238f5e12'/%3E%3C/linearGradient%3E%3C/defs%3E%3Cpath d='M600 0H250C370 40 470 130 600 300Z' fill='url(%23n)'/%3E%3Cpath d='M226 0C360 44 468 136 600 318' fill='none' stroke='url(%23g)' stroke-width='7'/%3E%3Cpath d='M290 0C400 34 492 110 600 250' fill='none' stroke='url(%23g)' stroke-width='1.6' opacity='.7'/%3E%3C/svg%3E") center/100% 100% no-repeat;pointer-events:none;z-index:0;filter:drop-shadow(0 10px 16px rgba(30,39,56,.22))}
 .cc-a::after{top:0;right:0}
-.cc-b::after{bottom:0;left:0;transform:rotate(180deg)}
+.cc-b::after{bottom:-1px;left:-1px;transform:rotate(180deg)}
 .con-curva>.wrap{position:relative;z-index:1}
 .valores{background:linear-gradient(90deg,#fff 34%,rgba(255,255,255,.86) 62%,rgba(255,255,255,.7)),url(img/fondo-oficina-sm.webp) right 40%/cover}
 .valores::before{display:none}
@@ -642,17 +667,60 @@ a.dato:hover{background:#fbf8f1;border-color:var(--gold)}
 @media (max-width:800px){.con-curva::after{width:44vw;height:24vw}.cc-b::after{display:none}}
 .hero-claro .hero-foto{inset:0 0 86px 0}
 .hero-claro .hero-marca{font-size:clamp(44px,6vw,92px)}
-.hero-frase{top:190px;right:clamp(28px,3.2vw,60px);font-size:clamp(26px,2.3vw,40px);max-width:300px}
+.hero-frase{top:calc(clamp(170px,21vw,350px) - 10px);right:clamp(28px,3vw,64px);font-size:clamp(24px,1.9vw,34px);max-width:270px}
+@media (max-width:1280px){.hero-frase{display:none}}
 .sw-b{bottom:86px;width:clamp(180px,20vw,340px);height:clamp(80px,9vw,150px)}
 @media (max-width:800px){.hero-claro .hero-foto{inset:0}.sw-b{display:none}}
 @media (max-width:800px){.hero-claro .hero-marca{font-size:clamp(28px,8.4vw,56px)}.hero-claro::before{background:linear-gradient(180deg,rgba(255,255,255,.9),rgba(255,255,255,.8) 55%,rgba(255,255,255,.35))!important}}
 .h2 em,.buscador label em,.hero-claro h1 em{background:linear-gradient(180deg,#e2b95c 0%,#c28f2c 38%,#8f5e12 72%,#b98322 100%);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent}
 .cta h2 em,.oscuro.compara .h2 em{background:var(--gold-txt);-webkit-background-clip:text;background-clip:text}
+
+/* ================= v7 · refinamiento (14/12) ================= */
+:root{--ink-2:#4a5466;--paper:#f7f7f5}
+.cab p,.manif-txt p,.val p,.mat-panel>p,.acta-txt>p,.paso p,.resultados p,details p,.cta p,.fases p,.val-cab p,.val-lista p,.hero .lead{font-weight:400}
+.h2,.hero-claro h1,.mat-btn b,.mat-panel h3,.val-lista h3,.fases b,.paso h3,summary,.acta-cab b,.form h3,.cta h2,.buscador label,.tabla-c .th,.foto figcaption b{font-weight:500}
+.marcador,.cinta span,.dato small{font-family:var(--cond)!important;font-stretch:normal!important;font-weight:500!important;letter-spacing:.22em!important}
+.marcador{font-size:13px}.dato small{font-size:12px}
+.cinta span{font-size:13.5px}.cinta div{animation-duration:90s}.cinta{padding:12px 0}
+.marca b{font-family:var(--cinzel)!important;font-stretch:normal!important;font-size:18px!important;letter-spacing:.06em!important;font-weight:700}
+.hero-claro h1{font-size:clamp(34px,4vw,60px)}
+.btn-oro{background:linear-gradient(100deg,#ecc771 0%,#c28f2c 48%,#a26d16 100%)!important;color:#1a1305;box-shadow:inset 0 1px 0 rgba(255,255,255,.45),0 10px 24px -16px rgba(120,80,20,.7)!important}
+.btn-oro:hover{background:linear-gradient(100deg,#f2d27a 0%,#cf9a36 48%,#ad7618 100%)!important}
+.mat-btn{border-radius:10px}.mat-panel,.form,.buscador,.resultados{border-radius:12px}.dato{border-radius:10px}.tabla-c{border-radius:12px}
+.foto{border-radius:6px}
+.foto::before{content:"";position:absolute;inset:8px;border:1px solid rgba(249,227,155,.5);border-radius:3px;z-index:2;pointer-events:none}
+.valores{background:#fff!important}
+.val-cab .h2{font-size:clamp(32px,3.2vw,46px)}
+.val-cab img{width:170px!important}
+.acta-sec,.centro{background:#f7f7f5!important}
+.valores{background:linear-gradient(180deg,#fff,#f7f7f5)!important}
+.contacto{background:#fff!important}
+.tabla-c .crit{background:#f7f7f5!important}
+a.dato:hover{background:#f7f7f5!important}
+.mapa{background:#f7f7f5!important}
+.balanza-pin{height:165vh!important}
+@media (max-width:900px){.balanza-pin{height:160vh!important}}
+.cta::before{background:linear-gradient(90deg,rgba(23,31,46,.97),rgba(29,38,56,.94) 60%,rgba(29,38,56,.9))!important}
+.g6{display:none!important}
+@media (min-width:881px){.g3{grid-column:1/5}.g4{grid-column:5/9}.g5{grid-column:9/13}.g3,.g4,.g5{grid-row:span 3}}
+
+@media (max-width:400px){.marca b{font-size:14px!important;letter-spacing:.03em!important}}
+@media (max-width:340px){.marca b{font-size:12.5px!important}.marca img{height:32px!important}}
+@media (prefers-reduced-motion:reduce){.balanza-pin{height:auto!important}}
+.acta-sec::before{-webkit-mask-image:linear-gradient(#000 70%,transparent);mask-image:linear-gradient(#000 70%,transparent)}
+.ejemplos>span{flex-basis:100%}
+@media (max-width:880px){.g3 img{object-position:50% 8%!important}}
+
+@media (min-width:881px){.g3{grid-column:1/6}.g4{grid-column:6/9}.g5{grid-column:9/13}.g3 img{object-position:22% 0!important}}
+.cta img.fondo{display:none}.cta::before{background:linear-gradient(90deg,#161d2b,#1d2638)!important}
+.tabla-c .crit,.foto figcaption span{font-family:var(--cond);font-stretch:normal;letter-spacing:.2em}
+
+.mapa-alt a{display:inline-block;padding:10px 6px}
 </style>
 </head>
 <body>
 <script>document.documentElement.classList.add('js')</script>
-<a class="sr" href="#contenido">Saltar al contenido</a>
+<a class="sr salto" href="#contenido">Saltar al contenido</a>
 
 <header class="nav" id="nav">
   <div class="wrap">
@@ -671,8 +739,8 @@ a.dato:hover{background:#fbf8f1;border-color:var(--gold)}
       </ul>
     </nav>
     <div style="display:flex;gap:10px;align-items:center">
-      <a class="btn btn-oro" href="https://wa.me/51967228977?text=Hola%2C%20quisiera%20solicitar%20una%20conciliaci%C3%B3n." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm4.5 12.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.4.1-.2 0-.3 0-.5l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3a2.9 2.9 0 0 0-.9 2.2 5.1 5.1 0 0 0 1.1 2.7 11.6 11.6 0 0 0 4.4 3.9c1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg><span>Solicitar conciliación</span></a>
-      <button class="burger" id="burger" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h10"/></svg></button>
+      <a class="btn btn-oro" aria-label="Solicitar conciliación por WhatsApp" href="https://wa.me/51967228977?text=Hola%2C%20quisiera%20solicitar%20una%20conciliaci%C3%B3n." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm4.5 12.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.4.1-.2 0-.3 0-.5l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3a2.9 2.9 0 0 0-.9 2.2 5.1 5.1 0 0 0 1.1 2.7 11.6 11.6 0 0 0 4.4 3.9c1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg><span>Solicitar conciliación</span></a>
+      <button class="burger" id="burger" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu"><svg class="i-abrir" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h10"/></svg><svg class="i-cerrar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
     </div>
   </div>
 </header>
@@ -687,7 +755,7 @@ a.dato:hover{background:#fbf8f1;border-color:var(--gold)}
     <img class="hero-iso" src="img/iso-color.png" alt="" width="400" height="287">
     <p class="hero-centro">Centro de Conciliación Extrajudicial</p>
     <p class="hero-marca">LEX CONCERTA</p>
-    <p class="hero-lema"><i></i><span>Promoviendo soluciones consensuadas<br>y una cultura de paz</span><i></i></p>
+    <p class="hero-lema"><i></i><span>Promoviendo soluciones consensuadas <br>y&nbsp;una cultura de&nbsp;paz</span><i></i></p>
     <h1 id="hT"><span class="ln"><span>Resuelve tu conflicto</span></span><span class="ln"><span><em>sin llegar a juicio.</em></span></span></h1>
     <p class="lead">Sentamos a las dos partes en una misma mesa, con un conciliador neutral, para que lleguen a un acuerdo firmado en un <b>acta con valor legal</b>.</p>
     <div class="ctas">
@@ -713,7 +781,7 @@ a.dato:hover{background:#fbf8f1;border-color:var(--gold)}
     <figure class="manif-foto rv">
       <div class="marco"><img src="img/oficina.webp" alt="Interior del Centro de Conciliación Lex Concerta: recepción, sala de espera y despachos" width="1200" height="1600" loading="lazy" style="object-position:50% 45%"></div>
       <div class="sello-grande" aria-hidden="true">
-        <svg viewBox="0 0 132 132"><defs><path id="cg" d="M66,66 m-52,0 a52,52 0 1,1 104,0 a52,52 0 1,1 -104,0"/></defs><text><textPath href="#cg">LEGAL · CONFIABLE · CONFIDENCIAL · CONCILIAR ·</textPath></text></svg>
+        <svg viewBox="0 0 132 132"><defs><path id="cg" d="M66,66 m-52,0 a52,52 0 1,1 104,0 a52,52 0 1,1 -104,0"/></defs><text><textPath href="#cg" textLength="320" lengthAdjust="spacing">CONFIABLE · CONFIDENCIAL · LEGAL ·</textPath></text></svg>
         <img src="img/iso-color.png" alt="" width="400" height="287">
       </div>
     </figure>
@@ -730,7 +798,7 @@ a.dato:hover{background:#fbf8f1;border-color:var(--gold)}
 
 <section class="sec valores oscuro con-curva cc-a" aria-labelledby="vT">
   <div class="wrap val-dos">
-    <div class="val-cab"><div class="marcador sello-txt rv"><i></i>Por qué Lex Concerta</div><h2 class="h2 rv d1" id="vT">Cinco compromisos <em>en cada caso</em></h2><p class="rv d2">Lo que encuentras desde que entras por nuestra puerta hasta que firmas el acta.</p><img class="rv d3" src="img/emblema-dorado.png" alt="" width="541" height="375"></div>
+    <div class="val-cab"><div class="marcador sello-txt rv"><i></i>Por qué Lex Concerta</div><h2 class="h2 rv d1" id="vT">Cinco compromisos <em>en cada caso</em></h2><p class="rv d2">Lo que encuentras desde que entras por nuestra puerta hasta que firmas el acta.</p><img class="rv d3" src="img/logo-color.webp" alt="" width="900" height="605" loading="lazy"></div>
     <ol class="val-lista"><li class="rv"><span class="ic"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 5l15 6v11c0 10-6.5 17-15 21-8.5-4-15-11-15-21V11z"/><path d="M17 24l5 5 9-10"/></svg></span><h3>Legal y confiable</h3><p>Procedimiento conforme a la Ley de Conciliación, a cargo de conciliadores acreditados.</p></li><li class="rv"><span class="ic"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="26" r="16"/><path d="M24 16v10l7 5M19 4h10M24 4v6"/></svg></span><h3>Rápido y eficiente</h3><p>Se resuelve en días, en una audiencia, en lugar de años de proceso judicial.</p></li><li class="rv"><span class="ic"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M13 6h16l8 8v28H13z"/><path d="M29 6v8h8M18 22h14M18 28h14"/><circle cx="31" cy="36" r="5"/></svg></span><h3>Acuerdos con valor legal</h3><p>El acta con acuerdo tiene mérito de título de ejecución y se puede exigir ante el juez.</p></li><li class="rv"><span class="ic"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="12" y="21" width="24" height="19" rx="3"/><path d="M17 21v-5a7 7 0 0 1 14 0v5M24 29v4"/></svg></span><h3>Confidencial y seguro</h3><p>Lo que se conversa en la audiencia queda entre las partes y el conciliador.</p></li><li class="rv"><span class="ic"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="17" cy="15" r="6"/><circle cx="33" cy="15" r="6"/><path d="M6 40c0-8 5-14 11-14s11 6 11 14M22 40c0-8 5-14 11-14s9 5 9 12"/></svg></span><h3>Profesionales especializados</h3><p>Un equipo que conoce cada materia y te explica todo en simple.</p></li></ol>
   </div>
 </section>
@@ -777,7 +845,7 @@ a.dato:hover{background:#fbf8f1;border-color:var(--gold)}
             <g class="acuerdo">
               <circle cx="300" cy="350" r="58" fill="#f4f5f5" stroke="#8f5e12" stroke-width="2.5"/>
               <circle cx="300" cy="350" r="36" fill="none" stroke="#8f5e12" stroke-width="1"/>
-              <text style="font-family:Archivo,sans-serif;font-stretch:125%;font-weight:700;font-size:10px;letter-spacing:2.4px;fill:#8f5e12"><textPath href="#cs">ACUERDO · LEX CONCERTA ·</textPath></text>
+              <text style="font-family:Archivo,sans-serif;font-stretch:125%;font-weight:700;font-size:10px;letter-spacing:2.4px;fill:#8f5e12"><textPath href="#cs" textLength="284" lengthAdjust="spacing">ACUERDO · LEX CONCERTA ·</textPath></text>
               <path d="M286 338l10 12 20-22" fill="none" stroke="#8f5e12" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" transform="translate(0,6)"/>
             </g>
           </svg>
@@ -813,13 +881,13 @@ a.dato:hover{background:#fbf8f1;border-color:var(--gold)}
     </div>
     <div class="buscador rv">
       <label for="busca">Cuéntanos tu problema <em>con tus palabras</em></label>
-      <div class="caja"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><input id="busca" type="search" autocomplete="off" placeholder="Ej.: me deben dinero y no me pagan" aria-describedby="sugT"></div>
+      <div class="caja"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><input id="busca" type="search" autocomplete="off" placeholder="Ej.: me deben dinero" aria-describedby="sugAyuda"></div><p class="sr" id="sugAyuda">Escribe tu problema y te sugerimos la materia; cada sugerencia abre WhatsApp con el mensaje listo.</p>
       <div class="sugerencias" id="sug" aria-live="polite"><span class="vacio" id="sugT">Te sugerimos la materia que corresponde y te abrimos WhatsApp con el mensaje listo.</span></div>
-      <p class="ejemplos">Prueba: <button type="button">quiero ver a mi hijo</button> · <button type="button">no me paga el alquiler</button> · <button type="button">herencia de mis padres</button> · <button type="button">obra con la municipalidad</button></p>
+      <p class="ejemplos"><span>Prueba:</span> <button type="button">quiero ver a mi hijo</button> <button type="button">no me paga el alquiler</button> <button type="button">herencia de mis padres</button> <button type="button">obra con la municipalidad</button></p>
     </div>
     <div class="mat-wrap">
       <div class="mat-nav rv" role="tablist" aria-label="Tipos de materia" id="matNav"></div>
-      <div id="matPaneles" class="rv d1"></div>
+      <div id="matPaneles" class="rv d1"></div><noscript><div class="mat-noscript"><div class="mat-panel"><h3>Materia de familia</h3><p>Acuerdos sobre los hijos, los alimentos y los bienes de la pareja, pensando primero en el bienestar de la familia.</p><ul class="mat-lista"><li><a href="https://wa.me/51967228977?text=Hola%2C%20quisiera%20conciliar%3A%20Pensi%C3%B3n%20de%20alimentos." target="_blank" rel="noopener"><span>Pensión de alimentos</span></a></li><li><a href="https://wa.me/51967228977?text=Hola%2C%20quisiera%20conciliar%3A%20Pensi%C3%B3n%20de%20alimentos%20a%20favor%20del%20conviviente." target="_blank" rel="noopener"><span>Pensión de alimentos a favor del conviviente</span></a></li><li><a href="https://wa.me/51967228977?text=Hola%2C%20quisiera%20conciliar%3A%20Aumento%20o%20reducci%C3%B3n%20de%20alimentos." target="_blank" rel="noopener"><span>Aumento o reducción de alimentos<small>Cuando fue fijada en un acta de conciliación</small></span></a></li><li><a href="https://wa.me/51967228977?text=Hola%2C%20quisiera%20conciliar%3A%20Exoneraci%C3%B3n%20de%20alimentos." target="_blank" rel="noopener"><span>Exoneración de alimentos</span></a></li><li><a href="https://wa.me/51967228977?text=Hola%2C%20quisiera%20conciliar%3A%20R%C3%A9gimen%20de%20visitas." target="_blank" rel="noopener"><span>Régimen de visitas</span></a></li><li><a href="https://wa.me/51967228977?text=Hola%2C%20quisiera%20conciliar%3A%20Variaci%C3%B3n%20del%20r%C3%A9gimen%20de%20visitas." target="_blank" rel="noopener"><span>Variación del régimen de visitas<small>Cuando fue fijado en un acta de conciliación</small></span></a></li><li><a href="https://wa.me/51967228977?text=Hola%2C%20quisiera%20conciliar%3A%20Tenencia." target="_blank" rel="noopener"><span>Tenencia</span></a></li><li><a href="https://wa.me/51967228977?text=Hola%2C%20quisiera%20conciliar%3A%20Gastos%20de%20embarazo%2C%20tenencia%20y%20alimentos." target="_blank" rel="noopener"><span>Gastos de embarazo, tenencia y alimentos</span></a></li><li><a href="https://wa.me/51967228977?text=Hola%2C%20quisiera%20conciliar%3A%20Liquidaci%C3%B3n%20de%20sociedad%20de%20gananciales." target="_blank" rel="noopener"><span>Liquidación de sociedad de gananciales</span></a></li><li><a href="https://wa.me/51967228977?text=Hola%2C%20quisiera%20conciliar%3A%20Liquidaci%C3%B3n%20de%20bienes%20de%20la%20uni%C3%B3n%20de%20hecho." target="_blank" rel="noopener"><span>Liquidación de bienes de la unión de hecho</span></a></li></ul></div><div class="mat-panel"><h3>Materia civil</h3><p>Deudas, contratos, propiedades y alquileres: se conversan, se acuerdan y quedan por escrito.</p><ul class="mat-lista"><li><a href="https://wa.me/51967228977?text=Hola%2C%20quisiera%20conciliar%3A%20Obligaci%C3%B3n%20de%20dar%20suma%20de%20dinero." target="_blank" rel="noopener"><span>Obligación de dar suma de dinero</span></a></li><li><a href="https://wa.me/51967228977?text=Hola%2C%20quisiera%20conciliar%3A%20Obligaci%C3%B3n%20de%20dar%2C%20hacer%20y%20no%20hacer." target="_blank" rel="noopener"><span>Obligación de dar, hacer y no hacer</span></a></li><li><a href="https://wa.me/51967228977?text=Hola%2C%20quisiera%20conciliar%3A%20Desalojo." target="_blank" rel="noopener"><span>Desalojo</span></a></li><li><a href="https://wa.me/51967228977?text=Hola%2C%20quisiera%20conciliar%3A%20Resoluci%C3%B3n%20de%20contrato." target="_blank" rel="noopener"><span>Resolución de contrato</span></a></li><li><a href="https://wa.me/51967228977?text=Hola%2C%20quisiera%20conciliar%3A%20Incumplimiento%20de%20contrato." target="_blank" rel="noopener"><span>Incumplimiento de contrato</span></a></li><li><a href="https://wa.me/51967228977?text=Hola%2C%20quisiera%20conciliar%3A%20Otorgamiento%20de%20escritura." target="_blank" rel="noopener"><span>Otorgamiento de escritura</span></a></li><li><a href="https://wa.me/51967228977?text=Hola%2C%20quisiera%20conciliar%3A%20Rectificaci%C3%B3n%20de%20%C3%A1reas%20y%20linderos." target="_blank" rel="noopener"><span>Rectificación de áreas y linderos</span></a></li><li><a href="https://wa.me/51967228977?text=Hola%2C%20quisiera%20conciliar%3A%20Ofrecimiento%20de%20pago." target="_blank" rel="noopener"><span>Ofrecimiento de pago</span></a></li><li><a href="https://wa.me/51967228977?text=Hola%2C%20quisiera%20conciliar%3A%20Divisi%C3%B3n%20y%20partici%C3%B3n." target="_blank" rel="noopener"><span>División y partición</span></a></li><li><a href="https://wa.me/51967228977?text=Hola%2C%20quisiera%20conciliar%3A%20Indemnizaci%C3%B3n." target="_blank" rel="noopener"><span>Indemnización</span></a></li><li><a href="https://wa.me/51967228977?text=Hola%2C%20quisiera%20conciliar%3A%20Indemnizaci%C3%B3n%20por%20separaci%C3%B3n%20unilateral%20de%20uni%C3%B3n%20de%20hecho." target="_blank" rel="noopener"><span>Indemnización por separación unilateral de unión de hecho</span></a></li><li><a href="https://wa.me/51967228977?text=Hola%2C%20quisiera%20conciliar%3A%20Retracto." target="_blank" rel="noopener"><span>Retracto</span></a></li><li><a href="https://wa.me/51967228977?text=Hola%2C%20quisiera%20conciliar%3A%20Petici%C3%B3n%20de%20herencia." target="_blank" rel="noopener"><span>Petición de herencia</span></a></li><li><a href="https://wa.me/51967228977?text=Hola%2C%20quisiera%20conciliar%3A%20Interdicto%20de%20retener%20o%20recobrar." target="_blank" rel="noopener"><span>Interdicto de retener o recobrar</span></a></li><li><a href="https://wa.me/51967228977?text=Hola%2C%20quisiera%20conciliar%3A%20Reivindicaci%C3%B3n." target="_blank" rel="noopener"><span>Reivindicación</span></a></li><li><a href="https://wa.me/51967228977?text=Hola%2C%20quisiera%20conciliar%3A%20Pago%20de%20mejoras." target="_blank" rel="noopener"><span>Pago de mejoras</span></a></li></ul></div><div class="mat-panel"><h3>Contrataciones con el Estado</h3><p>Controversias entre contratistas y entidades públicas durante la ejecución de un contrato.</p><ul class="mat-lista"><li><a href="https://wa.me/51967228977?text=Hola%2C%20quisiera%20conciliar%3A%20Resoluci%C3%B3n%20de%20contrato%20%28Contrataciones%20con%20el%20Estado%29." target="_blank" rel="noopener"><span>Resolución de contrato</span></a></li><li><a href="https://wa.me/51967228977?text=Hola%2C%20quisiera%20conciliar%3A%20Ampliaci%C3%B3n%20del%20plazo%20contractual%20%28Contrataciones%20con%20el%20Estado%29." target="_blank" rel="noopener"><span>Ampliación del plazo contractual</span></a></li><li><a href="https://wa.me/51967228977?text=Hola%2C%20quisiera%20conciliar%3A%20Recepci%C3%B3n%20y%20conformidad%20%28Contrataciones%20con%20el%20Estado%29." target="_blank" rel="noopener"><span>Recepción y conformidad</span></a></li><li><a href="https://wa.me/51967228977?text=Hola%2C%20quisiera%20conciliar%3A%20Valorizaciones%20o%20metrados%20%28Contrataciones%20con%20el%20Estado%29." target="_blank" rel="noopener"><span>Valorizaciones o metrados</span></a></li><li><a href="https://wa.me/51967228977?text=Hola%2C%20quisiera%20conciliar%3A%20Liquidaci%C3%B3n%20de%20contrato%20%28Contrataciones%20con%20el%20Estado%29." target="_blank" rel="noopener"><span>Liquidación de contrato</span></a></li><li><a href="https://wa.me/51967228977?text=Hola%2C%20quisiera%20conciliar%3A%20Obligaciones%20posteriores%20al%20pago%20%28Contrataciones%20con%20el%20Estado%29." target="_blank" rel="noopener"><span>Obligaciones posteriores al pago</span></a></li><li><a href="https://wa.me/51967228977?text=Hola%2C%20quisiera%20conciliar%3A%20Pagos%20%28Contrataciones%20con%20el%20Estado%29." target="_blank" rel="noopener"><span>Pagos</span></a></li><li><a href="https://wa.me/51967228977?text=Hola%2C%20quisiera%20conciliar%3A%20Resarcimiento%20de%20da%C3%B1os%20y%20perjuicios%20%28Contrataciones%20con%20el%20Estado%29." target="_blank" rel="noopener"><span>Resarcimiento de daños y perjuicios</span></a></li></ul></div></div></noscript>
     </div>
   </div>
 </section>
@@ -834,14 +902,14 @@ a.dato:hover{background:#fbf8f1;border-color:var(--gold)}
     </div>
     <div class="mesa rv d2">
       <span class="acta-hoja2" aria-hidden="true"></span>
-      <article class="acta" id="actaDoc" aria-live="polite">
+      <article class="acta" id="actaDoc">
         <span class="ejemplo sello-txt">Ejemplo</span>
         <header class="acta-cab"><img src="img/iso-color.png" alt="" width="400" height="287"><div><b>Acta de Conciliación</b><small id="actaNum">N.° 120-2026 · Comas, Lima</small></div></header>
         <dl><dt>Materia</dt><dd id="actaMat">Pensión de alimentos</dd><dt>Solicitante</dt><dd>Parte A</dd><dt>Invitado</dt><dd>Parte B</dd></dl>
-        <p class="clausula"><b>Acuerdo.— </b><span id="actaTxt"></span><span class="cursor" aria-hidden="true"></span></p>
+        <p class="clausula"><b>Acuerdo.— </b><span id="actaTxt" aria-hidden="true">La Parte B se compromete a depositar una pensión mensual para su menor hijo, los primeros cinco días de cada mes, en la cuenta que indique la Parte A.</span><span class="sr" id="actaSr"></span><span class="cursor" aria-hidden="true"></span></p>
         <div class="firmas">
           <div class="firma"><svg class="huella" viewBox="0 0 40 48" aria-hidden="true"><path d="M20 4c-9 0-15 7-15 16v8M20 9c-6 0-10 5-10 11v10c0 5 2 9 5 12M20 14c-3 0-5 3-5 6v12c0 4 1 7 3 10M20 19v14c0 4 1 7 3 10M25 20c0-3-2-6-5-6M30 22c0-7-4-13-10-13M35 26c0-12-7-22-15-22M25 24v10c0 3 1 6 2 8M30 27v7c0 3 1 6 2 8"/></svg><span>Parte A</span></div>
-          <svg class="estampa" viewBox="0 0 100 100" aria-hidden="true"><defs><path id="ce" d="M50,50 m-37,0 a37,37 0 1,1 74,0 a37,37 0 1,1 -74,0"/></defs><circle cx="50" cy="50" r="47" fill="none" stroke="#8f5e12" stroke-width="2"/><circle cx="50" cy="50" r="28" fill="none" stroke="#8f5e12" stroke-width="1"/><text><textPath href="#ce">LEX CONCERTA · CONCILIACIÓN ·</textPath></text><path d="M41 37v25h19M47 37v19" fill="none" stroke="#8f5e12" stroke-width="3" stroke-linecap="round"/></svg>
+          <svg class="estampa" viewBox="0 0 100 100" aria-hidden="true"><defs><path id="ce" d="M50,50 m-37,0 a37,37 0 1,1 74,0 a37,37 0 1,1 -74,0"/></defs><circle cx="50" cy="50" r="47" fill="none" stroke="#8f5e12" stroke-width="2"/><circle cx="50" cy="50" r="28" fill="none" stroke="#8f5e12" stroke-width="1"/><text><textPath href="#ce" textLength="226" lengthAdjust="spacing">LEX CONCERTA · CONCILIACIÓN ·</textPath></text><path d="M41 37v25h19M47 37v19" fill="none" stroke="#8f5e12" stroke-width="3" stroke-linecap="round"/></svg>
           <div class="firma"><svg class="huella" viewBox="0 0 40 48" aria-hidden="true"><path d="M20 4c-9 0-15 7-15 16v8M20 9c-6 0-10 5-10 11v10c0 5 2 9 5 12M20 14c-3 0-5 3-5 6v12c0 4 1 7 3 10M20 19v14c0 4 1 7 3 10M25 20c0-3-2-6-5-6M30 22c0-7-4-13-10-13M35 26c0-12-7-22-15-22M25 24v10c0 3 1 6 2 8M30 27v7c0 3 1 6 2 8"/></svg><span>Parte B</span></div>
         </div>
         <p class="efecto"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7"/></svg><span id="actaEf"></span></p>
@@ -863,7 +931,7 @@ a.dato:hover{background:#fbf8f1;border-color:var(--gold)}
       <li class="paso rv d3"><span class="num">04</span><h3>Acta</h3><p>Se redacta y firma el acta de conciliación, que te entregamos al terminar.</p></li>
     </ol>
     <div class="resultados rv">
-      <div><b><i style="background:#4cc38a"></i>Acuerdo total</b><p>Se resuelve todo el conflicto y el acta recoge cada compromiso.</p></div>
+      <div><b><i style="background:var(--gold-lo)"></i>Acuerdo total</b><p>Se resuelve todo el conflicto y el acta recoge cada compromiso.</p></div>
       <div><b><i style="background:var(--gold-hi)"></i>Acuerdo parcial</b><p>Se resuelve una parte; lo pendiente puedes llevarlo al juez.</p></div>
       <div><b><i style="background:#aeb8ca"></i>Sin acuerdo o inasistencia</b><p>Se deja constancia en el acta y quedas habilitado para demandar.</p></div>
     </div>
@@ -877,9 +945,9 @@ a.dato:hover{background:#fbf8f1;border-color:var(--gold)}
       <p class="rv d2">Sala de audiencias, despachos de conciliadores, área de abogados y sala de espera, en Av. Túpac Amaru 5379, Comas.</p>
     </div>
     <div class="galeria" id="galeria">
-      <figure class="foto g1 rv"><img src="img/sala.webp" alt="Sala de audiencias con mesa de reuniones" width="1600" height="1200" loading="lazy"><figcaption><b>Sala de audiencias</b><span>Donde se concilia</span></figcaption></figure>
+      <figure class="foto g1 rv"><img src="img/sala.webp" alt="Sala de audiencias con mesa de reuniones" width="1250" height="1000" loading="lazy"><figcaption><b>Sala de audiencias</b><span>Donde se concilia</span></figcaption></figure>
       <figure class="foto g2 rv d1"><img src="img/despacho.webp" alt="Despacho de conciliadores con biblioteca" width="1600" height="1200" loading="lazy" style="object-position:40% 50%"><figcaption><b>Despacho de conciliadores</b></figcaption></figure>
-      <figure class="foto g3 rv"><img src="img/fachada.webp" alt="Fachada del centro en Av. Túpac Amaru" width="1600" height="1200" loading="lazy" style="object-position:50% 35%"><figcaption><b>Fachada</b><span>Av. Túpac Amaru 5379</span></figcaption></figure>
+      <figure class="foto g3 rv"><img src="img/fachada.webp" alt="Fachada del centro en Av. Túpac Amaru" width="1139" height="996" loading="lazy" style="object-position:50% 35%"><figcaption><b>Fachada</b><span>Av. Túpac Amaru 5379</span></figcaption></figure>
       <figure class="foto g4 rv d1"><img src="img/abogados.webp" alt="Área de abogados" width="1200" height="1600" loading="lazy" style="object-position:60% 60%"><figcaption><b>Abogados</b></figcaption></figure>
       <figure class="foto g5 rv d2"><img src="img/espera.webp" alt="Sala de espera" width="860" height="1200" loading="lazy"><figcaption><b>Espera</b></figcaption></figure>
       <figure class="foto g6 rv d3"><img src="img/despacho-2.webp" alt="Escritorio del despacho con expedientes" width="1400" height="1156" loading="lazy"><figcaption><b>Atención personal</b></figcaption></figure>
@@ -909,21 +977,22 @@ a.dato:hover{background:#fbf8f1;border-color:var(--gold)}
       <h2 class="h2 rv d1" id="coT">Visítanos <em>en Comas</em></h2>
       <div class="datos rv d2">
         <a class="dato" href="https://wa.me/51967228977" target="_blank" rel="noopener"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.6-1.2A9 9 0 1 0 12 3Z"/><path d="M9 9.5c.3 1.8 2.6 4.7 5.5 5.5"/></svg></span><span><small>WhatsApp</small><span>967 228 977</span></span></a>
-        <div class="dato"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg></span><span><small>Teléfono</small><span>01 748 2706</span></span></div>
+        <a class="dato" href="tel:+5117482706"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg></span><span><small>Teléfono</small><span>01 748 2706</span></span></a>
         <a class="dato" href="mailto:lexconcerta@gmail.com"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></span><span><small>Correo</small><span>lexconcerta@gmail.com</span></span></a>
         <a class="dato" href="https://www.tiktok.com/@conciliacion_lexconcerta" target="_blank" rel="noopener"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3v11.5a3.5 3.5 0 1 1-3.5-3.5"/><path d="M14 3c.4 2.6 2.2 4.4 5 4.6"/></svg></span><span><small>TikTok</small><span>@conciliacion_lexconcerta</span><em>Consejos legales y cultura de paz</em></span></a>
         <a class="dato" href="https://www.google.com/maps/search/?api=1&amp;query=Av.%20T%C3%BApac%20Amaru%205379%2C%20Comas%2C%20Lima" target="_blank" rel="noopener"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-6 7-11.5a7 7 0 0 0-14 0C5 15 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg></span><span><small>Dirección</small><span>Av. Túpac Amaru 5379, Urb. Huaquillay II Etapa, Comas</span><em>Entre la financiera Pro Empresa y la tienda Toyota</em></span></a>
       </div>
-      <div class="mapa rv d3"><iframe title="Mapa: Av. Túpac Amaru 5379, Comas" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=Av.%20T%C3%BApac%20Amaru%205379%2C%20Comas%2C%20Lima&amp;z=16&amp;hl=es&amp;output=embed"></iframe></div>
+      <div class="mapa rv d3"><div class="mapa-alt"><b>Av. Túpac Amaru 5379</b><span>Urb. Huaquillay II Etapa, Comas</span><a href="https://maps.google.com/?q=Av.%20T%C3%BApac%20Amaru%205379%2C%20Comas%2C%20Lima" target="_blank" rel="noopener">Abrir en Google Maps</a></div><iframe title="Mapa: Av. Túpac Amaru 5379, Comas" onload="var l=this.parentNode.querySelector('.mapa-alt a');if(l)l.tabIndex=-1" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=Av.%20T%C3%BApac%20Amaru%205379%2C%20Comas%2C%20Lima&amp;z=16&amp;hl=es&amp;output=embed"></iframe></div>
     </div>
     <form class="form rv d1" id="form" novalidate>
       <h3>Cuéntanos tu caso</h3>
       <p>Completa los datos y se abrirá WhatsApp con tu mensaje listo para enviar.</p>
       <div class="campo" id="cNom"><label for="fNom">Tu nombre</label><input id="fNom" name="nombre" autocomplete="name" required><span class="error" id="eNom">Escribe tu nombre para saber cómo dirigirnos a ti.</span></div>
-      <div class="campo"><label for="fMat">Materia</label><select id="fMat" name="materia"></select></div>
+      <div class="campo"><label for="fMat">Materia</label><select id="fMat" name="materia"><optgroup label="Materia de familia"><option>Pensión de alimentos</option><option>Pensión de alimentos a favor del conviviente</option><option>Aumento o reducción de alimentos</option><option>Exoneración de alimentos</option><option>Régimen de visitas</option><option>Variación del régimen de visitas</option><option>Tenencia</option><option>Gastos de embarazo, tenencia y alimentos</option><option>Liquidación de sociedad de gananciales</option><option>Liquidación de bienes de la unión de hecho</option></optgroup><optgroup label="Materia civil"><option>Obligación de dar suma de dinero</option><option>Obligación de dar, hacer y no hacer</option><option>Desalojo</option><option>Resolución de contrato</option><option>Incumplimiento de contrato</option><option>Otorgamiento de escritura</option><option>Rectificación de áreas y linderos</option><option>Ofrecimiento de pago</option><option>División y partición</option><option>Indemnización</option><option>Indemnización por separación unilateral de unión de hecho</option><option>Retracto</option><option>Petición de herencia</option><option>Interdicto de retener o recobrar</option><option>Reivindicación</option><option>Pago de mejoras</option></optgroup><optgroup label="Contrataciones con el Estado"><option>Resolución de contrato</option><option>Ampliación del plazo contractual</option><option>Recepción y conformidad</option><option>Valorizaciones o metrados</option><option>Liquidación de contrato</option><option>Obligaciones posteriores al pago</option><option>Pagos</option><option>Resarcimiento de daños y perjuicios</option></optgroup><option>Otro tema</option></select></div>
       <div class="campo"><label for="fMsg">¿Qué pasó? <span style="font-weight:400;color:var(--ink-2)">(opcional)</span></label><textarea id="fMsg" name="mensaje"></textarea></div>
       <button class="btn btn-navy" type="submit"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm4.5 12.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.4.1-.2 0-.3 0-.5l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3a2.9 2.9 0 0 0-.9 2.2 5.1 5.1 0 0 0 1.1 2.7 11.6 11.6 0 0 0 4.4 3.9c1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg>Enviar por WhatsApp</button>
       <small>Tu información es confidencial.</small>
+      <noscript><p class="nojs-nota">Para enviar el formulario activa JavaScript, o escríbenos directo al <a href="https://wa.me/51967228977">WhatsApp 967 228 977</a>.</p></noscript>
     </form>
   </div>
 </section>
@@ -931,12 +1000,12 @@ a.dato:hover{background:#fbf8f1;border-color:var(--gold)}
 
 <footer class="pie">
   <div class="wrap">
-    <div class="pie-top"><img src="img/logo-dorado.webp" alt="Centro de Conciliación Extrajudicial Lex Concerta" width="900" height="605" loading="lazy"><p>Conciliar es la mejor forma de resolver conflictos <em>sin llegar a juicio.</em></p></div>
-    <div class="pie-bot"><span>© <span id="anio">2026</span> Lex Concerta · Av. Túpac Amaru 5379, Comas, Lima</span><span><a href="https://wa.me/51967228977" target="_blank" rel="noopener">967 228 977</a> · <a href="mailto:lexconcerta@gmail.com">lexconcerta@gmail.com</a> · <a href="https://www.tiktok.com/@conciliacion_lexconcerta" target="_blank" rel="noopener">TikTok</a></span></div>
+    <div class="pie-top"><img src="img/logo-dorado.webp" alt="Centro de Conciliación Extrajudicial Lex Concerta" width="900" height="605" loading="lazy"><p>Conciliar es la mejor forma de resolver conflictos <em>sin llegar a&nbsp;juicio.</em></p></div>
+    <div class="pie-bot"><span>© <span id="anio">2026</span> Lex Concerta · Av.&nbsp;Túpac Amaru 5379, Comas,&nbsp;Lima</span><span><a href="https://wa.me/51967228977" target="_blank" rel="noopener">967 228 977</a> · <a href="mailto:lexconcerta@gmail.com">lexconcerta@gmail.com</a> · <a href="https://www.tiktok.com/@conciliacion_lexconcerta" target="_blank" rel="noopener">TikTok</a></span></div>
   </div>
 </footer>
 
-<div class="visor" id="visor" role="dialog" aria-modal="true" aria-label="Foto ampliada"><button type="button" id="visorX" aria-label="Cerrar">×</button><img id="visorImg" alt=""></div>
+<div class="visor" id="visor" role="dialog" aria-modal="true" aria-label="Foto ampliada" hidden><button type="button" id="visorX" aria-label="Cerrar">×</button><img id="visorImg" alt=""></div>
 <a class="wa" href="https://wa.me/51967228977?text=Hola%2C%20quisiera%20solicitar%20una%20conciliaci%C3%B3n." target="_blank" rel="noopener" aria-label="Escríbenos por WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm4.5 12.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.4.1-.2 0-.3 0-.5l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3a2.9 2.9 0 0 0-.9 2.2 5.1 5.1 0 0 0 1.1 2.7 11.6 11.6 0 0 0 4.4 3.9c1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg></a>
 
 <script>
@@ -954,7 +1023,7 @@ a.dato:hover{background:#fbf8f1;border-color:var(--gold)}
     {id:'civil',nombre:'Civil',sub:'Deudas, contratos y propiedad',titulo:'Materia civil',txt:'Deudas, contratos, propiedades y alquileres: se conversan, se acuerdan y quedan por escrito.',items:['Obligación de dar suma de dinero','Obligación de dar, hacer y no hacer','Desalojo','Resolución de contrato','Incumplimiento de contrato','Otorgamiento de escritura','Rectificación de áreas y linderos','Ofrecimiento de pago','División y partición','Indemnización','Indemnización por separación unilateral de unión de hecho','Retracto','Petición de herencia','Interdicto de retener o recobrar','Reivindicación','Pago de mejoras']},
     {id:'estado',nombre:'Estado',sub:'Contrataciones públicas',titulo:'Contrataciones con el Estado',txt:'Controversias entre contratistas y entidades públicas durante la ejecución de un contrato.',items:['Resolución de contrato','Ampliación del plazo contractual','Recepción y conformidad','Valorizaciones o metrados','Liquidación de contrato','Obligaciones posteriores al pago','Pagos','Resarcimiento de daños y perjuicios']}];
   $('matNav').innerHTML=MAT.map(function(m,i){return '<button class="mat-btn" role="tab" id="t-'+m.id+'" aria-controls="p-'+m.id+'" aria-selected="'+(i===0)+'" tabindex="'+(i?-1:0)+'"><span class="ic">'+IC[m.id]+'</span><span><b>'+m.nombre+'</b><small>'+m.sub+'</small></span><span class="n">'+m.items.length+'</span></button>'}).join('');
-  $('matPaneles').innerHTML=MAT.map(function(m,i){return '<div class="mat-panel" role="tabpanel" id="p-'+m.id+'" aria-labelledby="t-'+m.id+'"'+(i?' hidden':'')+'><h3>'+m.titulo+'</h3><p>'+m.txt+'</p><ul class="mat-lista">'+m.items.map(function(it){var t=typeof it==='string'?it:it[0],s=typeof it==='string'?'':it[1];return '<li><a href="'+wa('Hola, quisiera conciliar: '+t+'.')+'" target="_blank" rel="noopener"><span>'+esc(t)+(s?'<small>'+esc(s)+'</small>':'')+'</span></a></li>'}).join('')+'</ul><div class="mat-pie"><span>¿Tu caso es de '+m.nombre.toLowerCase()+'? Te orientamos sin compromiso.</span><a class="btn btn-oro" href="'+wa('Hola, quisiera una consulta sobre '+m.titulo.toLowerCase()+'.')+'" target="_blank" rel="noopener">Consultar ahora</a></div></div>'}).join('');
+  $('matPaneles').innerHTML=MAT.map(function(m,i){return '<div class="mat-panel" role="tabpanel" id="p-'+m.id+'" aria-labelledby="t-'+m.id+'"'+(i?' hidden':'')+'><h3>'+m.titulo+'</h3><p>'+m.txt+'</p><ul class="mat-lista">'+m.items.map(function(it){var t=typeof it==='string'?it:it[0],s=typeof it==='string'?'':it[1];return '<li><a href="'+wa('Hola, quisiera conciliar: '+t+(m.id==='estado'?' (Contrataciones con el Estado)':'')+'.')+'" target="_blank" rel="noopener"><span>'+esc(t)+(s?'<small>'+esc(s)+'</small>':'')+'</span></a></li>'}).join('')+'</ul><div class="mat-pie"><span>¿Tu caso es de '+m.nombre.toLowerCase()+'? Te orientamos sin compromiso.</span><a class="btn btn-oro" href="'+wa('Hola, quisiera una consulta sobre '+(m.id==='estado'?'Contrataciones con el Estado':m.titulo.toLowerCase())+'.')+'" target="_blank" rel="noopener">Consultar ahora</a></div></div>'}).join('');
   var tabs=[].slice.call(document.querySelectorAll('.mat-btn'));
   function activa(t){tabs.forEach(function(x){var on=x===t;x.setAttribute('aria-selected',on);x.tabIndex=on?0:-1;$(x.getAttribute('aria-controls')).hidden=!on})}
   tabs.forEach(function(t,i){t.addEventListener('click',function(){activa(t)});t.addEventListener('keydown',function(e){var k=e.key==='ArrowDown'||e.key==='ArrowRight'?1:e.key==='ArrowUp'||e.key==='ArrowLeft'?-1:0;if(k){e.preventDefault();var n=tabs[(i+k+tabs.length)%tabs.length];n.focus();activa(n)}})});
@@ -962,7 +1031,7 @@ a.dato:hover{background:#fbf8f1;border-color:var(--gold)}
   var sel=$('fMat');sel.innerHTML=MAT.map(function(m){return '<optgroup label="'+m.titulo+'">'+m.items.map(function(it){return '<option>'+esc(typeof it==='string'?it:it[0])+'</option>'}).join('')+'</optgroup>'}).join('')+'<option>Otro tema</option>';
   $('form').addEventListener('submit',function(e){e.preventDefault();var n=$('fNom').value.trim();if(!n){$('cNom').classList.add('mal');$('fNom').setAttribute('aria-invalid','true');$('fNom').setAttribute('aria-describedby','eNom');$('fNom').focus();return}
     $('cNom').classList.remove('mal');$('fNom').removeAttribute('aria-invalid');var m=$('fMsg').value.trim();window.open(wa('Hola, soy '+n+'. Quisiera conciliar: '+sel.value+'.'+(m?' '+m:'')),'_blank','noopener')});
-  $('fNom').addEventListener('input',function(){if(this.value.trim())$('cNom').classList.remove('mal')});
+  $('fNom').addEventListener('input',function(){if(this.value.trim()){$('cNom').classList.remove('mal');this.removeAttribute('aria-invalid')}});
 
   var CASOS=[
     {b:'Alimentos',mat:'Pensión de alimentos',txt:'La Parte B se compromete a depositar una pensión mensual para su menor hijo, los primeros cinco días de cada mes, en la cuenta que indique la Parte A.',ef:'Si no se cumple, se exige ante el juez sin empezar un juicio desde cero.'},
@@ -973,28 +1042,33 @@ a.dato:hover{background:#fbf8f1;border-color:var(--gold)}
   var acta=$('actaDoc'),txt=$('actaTxt'),timer=null,visto=false;
   $('casos').innerHTML=CASOS.map(function(c,i){return '<button type="button" aria-pressed="'+(i===0)+'" data-i="'+i+'">'+c.b+'</button>'}).join('');
   function escribe(i){var c=CASOS[i];clearInterval(timer);acta.classList.remove('firmada');void acta.offsetWidth;
-    $('actaMat').textContent=c.mat;$('actaEf').textContent=c.ef;$('actaNum').textContent='N.° '+String(120+i*37).padStart(3,'0')+'-2026 · Comas, Lima';
+    $('actaMat').textContent=c.mat;$('actaSr').textContent='Ejemplo de acta. Materia: '+c.mat+'. Acuerdo: '+c.txt+' '+c.ef;$('actaEf').textContent=c.ef;$('actaNum').textContent='N.° '+String(120+i*37).padStart(3,'0')+'-2026 · Comas, Lima';
     if(RM){txt.textContent=c.txt;acta.classList.add('firmada');return}
     var k=0;txt.textContent='';timer=setInterval(function(){k+=2;txt.textContent=c.txt.slice(0,k);if(k>=c.txt.length){clearInterval(timer);acta.classList.add('firmada')}},18)}
-  [].forEach.call(document.querySelectorAll('#casos button'),function(b){b.addEventListener('click',function(){[].forEach.call(document.querySelectorAll('#casos button'),function(x){x.setAttribute('aria-pressed',x===b)});escribe(+b.dataset.i)})});
+  [].forEach.call(document.querySelectorAll('#casos button'),function(b){b.addEventListener('click',function(){$('actaSr').setAttribute('aria-live','polite');[].forEach.call(document.querySelectorAll('#casos button'),function(x){x.setAttribute('aria-pressed',x===b)});escribe(+b.dataset.i)})});
   txt.textContent=CASOS[0].txt;$('actaEf').textContent=CASOS[0].ef;
   new IntersectionObserver(function(es,o){if(es[0].isIntersecting&&!visto){visto=true;escribe(0);o.disconnect()}},{threshold:.4}).observe(acta);
 
-  var nav=$('nav');function onS(){nav.classList.toggle('solida',scrollY>30)}onS();addEventListener('scroll',onS,{passive:true});
+  var nav=$('nav'),waF=document.querySelector('.wa');function onS(){nav.classList.toggle('solida',scrollY>30);waF.classList.toggle('ver',scrollY>innerHeight*.75)}onS();addEventListener('scroll',onS,{passive:true});
   var bur=$('burger'),menu=$('menu');
-  bur.addEventListener('click',function(){var o=menu.classList.toggle('abierto');bur.setAttribute('aria-expanded',o);nav.classList.add('solida')});
-  menu.addEventListener('click',function(e){if(e.target.tagName==='A'){menu.classList.remove('abierto');bur.setAttribute('aria-expanded','false')}});
+  function menuEstado(o){menu.classList.toggle('abierto',o);bur.setAttribute('aria-expanded',o);bur.setAttribute('aria-label',o?'Cerrar menú':'Abrir menú');bur.classList.toggle('x',o);if(o)nav.classList.add('solida');else onS()}
+  bur.addEventListener('click',function(){var o=!menu.classList.contains('abierto');menuEstado(o);if(o){var a=menu.querySelector('a');if(a)a.focus()}});
+  menu.addEventListener('click',function(e){if(e.target.tagName==='A')menuEstado(false)});
+  addEventListener('keydown',function(e){if(e.key==='Escape'&&menu.classList.contains('abierto')){menuEstado(false);bur.focus()}});
+  menu.addEventListener('focusout',function(e){if(menu.classList.contains('abierto')&&e.relatedTarget&&!menu.contains(e.relatedTarget)&&e.relatedTarget!==bur)menuEstado(false)});
+  document.addEventListener('click',function(e){if(menu.classList.contains('abierto')&&!menu.contains(e.target)&&!bur.contains(e.target))menuEstado(false)});
 
   var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{rootMargin:'0px 0px -8% 0px'});
   [].forEach.call(document.querySelectorAll('.rv'),function(el){io.observe(el)});
 
   var visor=$('visor'),vi=$('visorImg'),ult=null;
   [].forEach.call(document.querySelectorAll('#galeria .foto'),function(f){f.tabIndex=0;f.setAttribute('role','button');
-    function abre(){var im=f.querySelector('img');vi.src=im.src;vi.alt=im.alt;ult=f;visor.classList.add('on');$('visorX').focus()}
+    f.setAttribute('aria-label','Ampliar foto: '+f.querySelector('figcaption b').textContent);
+    function abre(){var im=f.querySelector('img');vi.src=im.src;vi.alt=im.alt;ult=f;visor.hidden=false;void visor.offsetWidth;visor.classList.add('on');document.body.classList.add('fijo');$('visorX').focus()}
     f.addEventListener('click',abre);f.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();abre()}})});
-  function cierra(){visor.classList.remove('on');if(ult)ult.focus()}
+  function cierra(){visor.classList.remove('on');document.body.classList.remove('fijo');setTimeout(function(){if(!visor.classList.contains('on'))visor.hidden=true},400);if(ult)ult.focus()}
   $('visorX').addEventListener('click',cierra);visor.addEventListener('click',function(e){if(e.target===visor)cierra()});
-  addEventListener('keydown',function(e){if(e.key==='Escape'&&visor.classList.contains('on'))cierra()});
+  addEventListener('keydown',function(e){if(!visor.classList.contains('on'))return;if(e.key==='Escape')cierra();else if(e.key==='Tab'){e.preventDefault();$('visorX').focus()}});
 
   /* buscador de materias */
   function norm(t){return t.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'')}
@@ -1012,7 +1086,7 @@ a.dato:hover{background:#fbf8f1;border-color:var(--gold)}
     [['terreno','lindero','medida','area','metros'],['Rectificación de áreas y linderos','División y partición']],
     [['herencia','herede','fallec','murio','padres','sucesion'],['Petición de herencia','División y partición']],
     [['escritura','notari','minuta','compraventa','firmar la venta'],['Otorgamiento de escritura']],
-    [['estado','municipal','entidad','obra','licitac','contratista','ministerio','gobierno','valoriz','metrado'],['Resolución de contrato','Ampliación del plazo contractual','Valorizaciones o metrados','Liquidación de contrato','Pagos'],'Estado'],
+    [['el estado','del estado','municipal','entidad','obra','licitac','contratista','ministerio','gobierno','valoriz','metrado'],['Resolución de contrato','Ampliación del plazo contractual','Valorizaciones o metrados','Liquidación de contrato','Pagos'],'Estado'],
     [['dano','perjuicio','choque','chocaron','choco','accidente','romp','malogr'],['Indemnización']],
     [['invad','recuperar','ocupa mi','apropi'],['Reivindicación','Interdicto de retener o recobrar']],
     [['mejora','construi','remodel'],['Pago de mejoras']],
@@ -1020,7 +1094,8 @@ a.dato:hover{background:#fbf8f1;border-color:var(--gold)}
   function grupoDe(t){var r=TODAS.filter(function(x){return x.t===t})[0];return r?r.g:''}
   function busca(q){
     var n=norm(q).trim(),out=[],gr={};if(n.length<3){$('sug').innerHTML='<span class="vacio">Te sugerimos la materia que corresponde y te abrimos WhatsApp con el mensaje listo.</span>';return}
-    SIN.forEach(function(r){if(r[0].some(function(k){return n.indexOf(k)>-1}))r[1].forEach(function(t){if(out.indexOf(t)<0){out.push(t);if(r[2])gr[t]=r[2]}})});
+    var nb=' '+n.replace(/[^a-z0-9ñ ]+/g,' ').replace(/\s+/g,' ')+' ',ENT=['casa','obra','menor','area','bebe','plata'];
+    SIN.forEach(function(r){if(r[0].some(function(k){return ENT.indexOf(k)>-1?nb.indexOf(' '+k+' ')>-1:nb.indexOf(' '+k)>-1}))r[1].forEach(function(t){if(out.indexOf(t)<0){out.push(t);if(r[2])gr[t]=r[2]}})});
     TODAS.forEach(function(x){var nt=norm(x.t);if(n.split(/\s+/).some(function(w){return w.length>3&&nt.indexOf(w)>-1})&&out.indexOf(x.t)<0)out.push(x.t)});
     out=out.slice(0,5);
     $('sug').innerHTML=out.length?out.map(function(t){return '<a href="'+wa('Hola, quisiera conciliar: '+t+'. Mi caso: '+q.trim())+'" target="_blank" rel="noopener"><small>'+esc(gr[t]||grupoDe(t))+'</small>'+esc(t)+'</a>'}).join(''):
